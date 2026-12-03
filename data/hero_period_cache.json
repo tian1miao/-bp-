@@ -1,2279 +1,2279 @@
 {
   "107": [
     {
-      "winRate": 42.79,
-      "intervalRate": 37.17,
+      "winRate": 42.8,
+      "intervalRate": 36.87,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.49,
-      "intervalRate": 51.51,
+      "winRate": 48.67,
+      "intervalRate": 51.81,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.28,
-      "intervalRate": 11.33,
+      "winRate": 51.09,
+      "intervalRate": 11.32,
       "durationRange": "18分钟+"
     }
   ],
   "108": [
     {
-      "winRate": 50.28,
-      "intervalRate": 38.4,
+      "winRate": 50.36,
+      "intervalRate": 37.91,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.58,
-      "intervalRate": 50.24,
+      "winRate": 48.62,
+      "intervalRate": 50.66,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.94,
-      "intervalRate": 11.36,
+      "winRate": 49.12,
+      "intervalRate": 11.43,
       "durationRange": "18分钟+"
     }
   ],
   "106": [
     {
-      "winRate": 49.16,
-      "intervalRate": 39.73,
+      "winRate": 48.77,
+      "intervalRate": 39.36,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.41,
-      "intervalRate": 50.16,
+      "winRate": 46.8,
+      "intervalRate": 50.44,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.69,
-      "intervalRate": 10.11,
+      "winRate": 47.75,
+      "intervalRate": 10.2,
       "durationRange": "18分钟+"
     }
   ],
   "110": [
     {
-      "winRate": 43.07,
-      "intervalRate": 37.87,
+      "winRate": 43.28,
+      "intervalRate": 37.8,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.22,
+      "winRate": 47.28,
       "intervalRate": 50.29,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.66,
-      "intervalRate": 11.84,
+      "winRate": 53.64,
+      "intervalRate": 11.91,
       "durationRange": "18分钟+"
     }
   ],
   "111": [
     {
-      "winRate": 56.03,
-      "intervalRate": 40.74,
+      "winRate": 56.02,
+      "intervalRate": 40.53,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.38,
-      "intervalRate": 49.54,
+      "winRate": 51.07,
+      "intervalRate": 49.63,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.1,
-      "intervalRate": 9.72,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "112": [
-    {
-      "winRate": 54.14,
-      "intervalRate": 38.28,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.84,
-      "intervalRate": 51.13,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 52.8,
-      "intervalRate": 10.59,
+      "winRate": 52.03,
+      "intervalRate": 9.84,
       "durationRange": "18分钟+"
     }
   ],
   "109": [
     {
-      "winRate": 42.73,
-      "intervalRate": 41.21,
+      "winRate": 42.6,
+      "intervalRate": 41.19,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.92,
-      "intervalRate": 49.89,
+      "winRate": 47.99,
+      "intervalRate": 49.81,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.16,
-      "intervalRate": 8.9,
+      "winRate": 51.33,
+      "intervalRate": 9,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "112": [
+    {
+      "winRate": 54.55,
+      "intervalRate": 38.18,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 49.79,
+      "intervalRate": 51.26,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 51.96,
+      "intervalRate": 10.56,
       "durationRange": "18分钟+"
     }
   ],
   "105": [
     {
-      "winRate": 45.28,
-      "intervalRate": 36.77,
+      "winRate": 45.18,
+      "intervalRate": 36.57,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 46.57,
-      "intervalRate": 51.39,
+      "winRate": 46.3,
+      "intervalRate": 51.59,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.28,
-      "intervalRate": 11.85,
+      "winRate": 47.97,
+      "intervalRate": 11.84,
       "durationRange": "18分钟+"
     }
   ],
   "115": [
     {
-      "winRate": 52.52,
-      "intervalRate": 42.39,
+      "winRate": 52.23,
+      "intervalRate": 42.23,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.68,
-      "intervalRate": 48.97,
+      "winRate": 51.6,
+      "intervalRate": 49.09,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.94,
-      "intervalRate": 8.64,
+      "winRate": 53.34,
+      "intervalRate": 8.67,
       "durationRange": "18分钟+"
     }
   ],
   "117": [
     {
-      "winRate": 52.68,
-      "intervalRate": 39.03,
+      "winRate": 52.49,
+      "intervalRate": 39.08,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.65,
-      "intervalRate": 50.17,
+      "winRate": 49.41,
+      "intervalRate": 50.04,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.46,
-      "intervalRate": 10.8,
+      "winRate": 48.47,
+      "intervalRate": 10.88,
       "durationRange": "18分钟+"
     }
   ],
   "113": [
     {
       "winRate": 46.75,
-      "intervalRate": 34.27,
+      "intervalRate": 34.28,
       "durationRange": "0-12分钟"
     },
     {
       "winRate": 51.11,
-      "intervalRate": 52.41,
+      "intervalRate": 52.37,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.8,
-      "intervalRate": 13.32,
+      "winRate": 52.6,
+      "intervalRate": 13.35,
       "durationRange": "18分钟+"
     }
   ],
   "120": [
     {
-      "winRate": 41.83,
-      "intervalRate": 39.22,
+      "winRate": 41.72,
+      "intervalRate": 39.23,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.69,
-      "intervalRate": 50.61,
+      "winRate": 47.68,
+      "intervalRate": 50.71,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.18,
-      "intervalRate": 10.17,
+      "winRate": 49.3,
+      "intervalRate": 10.06,
       "durationRange": "18分钟+"
     }
   ],
   "114": [
     {
       "winRate": 48.75,
-      "intervalRate": 42.69,
+      "intervalRate": 42.79,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.01,
-      "intervalRate": 48.07,
+      "winRate": 48.11,
+      "intervalRate": 48.04,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.69,
-      "intervalRate": 9.23,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "125": [
-    {
-      "winRate": 51.29,
-      "intervalRate": 35.09,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.82,
-      "intervalRate": 51.93,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 54.9,
-      "intervalRate": 12.98,
+      "winRate": 50.47,
+      "intervalRate": 9.17,
       "durationRange": "18分钟+"
     }
   ],
   "118": [
     {
-      "winRate": 47.84,
-      "intervalRate": 37.51,
+      "winRate": 47.72,
+      "intervalRate": 37.47,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.22,
+      "winRate": 51.1,
       "intervalRate": 51.35,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.37,
-      "intervalRate": 11.14,
+      "winRate": 49.52,
+      "intervalRate": 11.19,
       "durationRange": "18分钟+"
     }
   ],
-  "116": [
+  "125": [
     {
-      "winRate": 46.48,
-      "intervalRate": 40.32,
+      "winRate": 51.23,
+      "intervalRate": 35.09,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 53.36,
-      "intervalRate": 50.13,
+      "winRate": 50.71,
+      "intervalRate": 51.82,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.87,
-      "intervalRate": 9.55,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "123": [
-    {
-      "winRate": 42.49,
-      "intervalRate": 37.39,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 46.11,
-      "intervalRate": 51.62,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 47.82,
-      "intervalRate": 10.99,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "119": [
-    {
-      "winRate": 46.69,
-      "intervalRate": 39.94,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 51.7,
-      "intervalRate": 50.6,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 52.15,
-      "intervalRate": 9.46,
+      "winRate": 54.88,
+      "intervalRate": 13.09,
       "durationRange": "18分钟+"
     }
   ],
   "121": [
     {
-      "winRate": 54.45,
-      "intervalRate": 41.86,
+      "winRate": 54.24,
+      "intervalRate": 41.73,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.37,
-      "intervalRate": 48.69,
+      "winRate": 49.23,
+      "intervalRate": 48.79,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 46.79,
-      "intervalRate": 9.45,
+      "winRate": 47.08,
+      "intervalRate": 9.49,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "116": [
+    {
+      "winRate": 46.33,
+      "intervalRate": 40.35,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 53.38,
+      "intervalRate": 50.09,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 54.18,
+      "intervalRate": 9.56,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "123": [
+    {
+      "winRate": 42.57,
+      "intervalRate": 37.35,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 46.05,
+      "intervalRate": 51.65,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 47.76,
+      "intervalRate": 11,
       "durationRange": "18分钟+"
     }
   ],
   "126": [
     {
-      "winRate": 56.76,
-      "intervalRate": 38.89,
+      "winRate": 56.74,
+      "intervalRate": 38.74,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.56,
-      "intervalRate": 50.33,
+      "winRate": 50.5,
+      "intervalRate": 50.52,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.8,
-      "intervalRate": 10.78,
+      "winRate": 47.52,
+      "intervalRate": 10.73,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "119": [
+    {
+      "winRate": 46.59,
+      "intervalRate": 39.93,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 51.56,
+      "intervalRate": 50.62,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 52.15,
+      "intervalRate": 9.45,
       "durationRange": "18分钟+"
     }
   ],
   "127": [
     {
-      "winRate": 45.43,
-      "intervalRate": 35.39,
+      "winRate": 44.96,
+      "intervalRate": 35.46,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.17,
-      "intervalRate": 51.21,
+      "winRate": 50.5,
+      "intervalRate": 51.26,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.92,
-      "intervalRate": 13.4,
+      "winRate": 47.6,
+      "intervalRate": 13.28,
       "durationRange": "18分钟+"
     }
   ],
   "124": [
     {
-      "winRate": 56.29,
-      "intervalRate": 37.98,
+      "winRate": 56.46,
+      "intervalRate": 37.95,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.16,
-      "intervalRate": 51.32,
+      "winRate": 49.2,
+      "intervalRate": 51.38,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.79,
-      "intervalRate": 10.7,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "132": [
-    {
-      "winRate": 48.64,
-      "intervalRate": 37.14,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.99,
-      "intervalRate": 51.03,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 47.94,
-      "intervalRate": 11.83,
+      "winRate": 48.75,
+      "intervalRate": 10.67,
       "durationRange": "18分钟+"
     }
   ],
   "128": [
     {
-      "winRate": 49.58,
-      "intervalRate": 39.54,
+      "winRate": 50.26,
+      "intervalRate": 39.45,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.9,
-      "intervalRate": 50.98,
+      "winRate": 50.29,
+      "intervalRate": 50.9,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.27,
-      "intervalRate": 9.48,
+      "winRate": 49.19,
+      "intervalRate": 9.65,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "132": [
+    {
+      "winRate": 48.71,
+      "intervalRate": 37.03,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.93,
+      "intervalRate": 51.1,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 48.88,
+      "intervalRate": 11.87,
       "durationRange": "18分钟+"
     }
   ],
   "130": [
     {
-      "winRate": 43.8,
-      "intervalRate": 36.8,
+      "winRate": 43.48,
+      "intervalRate": 36.46,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.9,
-      "intervalRate": 52.13,
+      "winRate": 50.97,
+      "intervalRate": 52.34,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.98,
-      "intervalRate": 11.07,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "134": [
-    {
-      "winRate": 50.01,
-      "intervalRate": 38.81,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.05,
-      "intervalRate": 50.33,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 47.39,
-      "intervalRate": 10.86,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "131": [
-    {
-      "winRate": 49.64,
-      "intervalRate": 34.39,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.76,
-      "intervalRate": 52.97,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 52.74,
-      "intervalRate": 12.64,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "133": [
-    {
-      "winRate": 49.44,
-      "intervalRate": 41.73,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 48.08,
-      "intervalRate": 48.41,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 47.94,
-      "intervalRate": 9.86,
+      "winRate": 53.33,
+      "intervalRate": 11.2,
       "durationRange": "18分钟+"
     }
   ],
   "135": [
     {
-      "winRate": 48.17,
-      "intervalRate": 37.23,
+      "winRate": 48.16,
+      "intervalRate": 37.14,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.64,
-      "intervalRate": 51.26,
+      "winRate": 49.63,
+      "intervalRate": 51.34,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.14,
-      "intervalRate": 11.51,
+      "winRate": 48.97,
+      "intervalRate": 11.52,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "133": [
+    {
+      "winRate": 49.45,
+      "intervalRate": 41.59,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 48.22,
+      "intervalRate": 48.59,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 47.96,
+      "intervalRate": 9.81,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "134": [
+    {
+      "winRate": 50.15,
+      "intervalRate": 38.73,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.19,
+      "intervalRate": 50.29,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 47.12,
+      "intervalRate": 10.98,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "131": [
+    {
+      "winRate": 49.46,
+      "intervalRate": 34.51,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.5,
+      "intervalRate": 53.06,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 52.28,
+      "intervalRate": 12.43,
       "durationRange": "18分钟+"
     }
   ],
   "129": [
     {
-      "winRate": 50.59,
-      "intervalRate": 41.58,
+      "winRate": 50.07,
+      "intervalRate": 41.57,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 52.45,
-      "intervalRate": 47.94,
+      "winRate": 52.64,
+      "intervalRate": 48.15,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.41,
-      "intervalRate": 10.48,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "138": [
-    {
-      "winRate": 43.42,
-      "intervalRate": 38.27,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 48.42,
-      "intervalRate": 51.89,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 49.15,
-      "intervalRate": 9.83,
+      "winRate": 48.22,
+      "intervalRate": 10.29,
       "durationRange": "18分钟+"
     }
   ],
   "140": [
     {
       "winRate": 54.2,
-      "intervalRate": 36.99,
+      "intervalRate": 36.73,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 52.41,
-      "intervalRate": 51.3,
+      "winRate": 51.96,
+      "intervalRate": 51.32,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.7,
-      "intervalRate": 11.7,
+      "winRate": 51.47,
+      "intervalRate": 11.95,
       "durationRange": "18分钟+"
     }
   ],
   "136": [
     {
-      "winRate": 54.11,
-      "intervalRate": 38.41,
+      "winRate": 54.24,
+      "intervalRate": 38.49,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.1,
-      "intervalRate": 50.55,
+      "winRate": 49.77,
+      "intervalRate": 50.39,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 44.08,
-      "intervalRate": 11.04,
+      "winRate": 43.85,
+      "intervalRate": 11.11,
       "durationRange": "18分钟+"
     }
   ],
-  "139": [
+  "138": [
     {
-      "winRate": 46.4,
-      "intervalRate": 41.45,
+      "winRate": 43.23,
+      "intervalRate": 38.34,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 53.22,
-      "intervalRate": 49.29,
+      "winRate": 48.16,
+      "intervalRate": 51.8,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 56.2,
-      "intervalRate": 9.25,
+      "winRate": 49.63,
+      "intervalRate": 9.86,
       "durationRange": "18分钟+"
     }
   ],
   "141": [
     {
-      "winRate": 49.89,
-      "intervalRate": 40.58,
+      "winRate": 49.97,
+      "intervalRate": 40.75,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 53.17,
-      "intervalRate": 50.55,
+      "winRate": 53.14,
+      "intervalRate": 50.33,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 57.07,
-      "intervalRate": 8.87,
+      "winRate": 56.73,
+      "intervalRate": 8.92,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "139": [
+    {
+      "winRate": 46.18,
+      "intervalRate": 41.26,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 53.15,
+      "intervalRate": 49.45,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 56.5,
+      "intervalRate": 9.29,
       "durationRange": "18分钟+"
     }
   ],
   "137": [
     {
-      "winRate": 49.87,
-      "intervalRate": 36.36,
+      "winRate": 49.74,
+      "intervalRate": 36.29,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.39,
-      "intervalRate": 52.39,
+      "winRate": 50.97,
+      "intervalRate": 52.27,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.34,
-      "intervalRate": 11.25,
+      "winRate": 52.8,
+      "intervalRate": 11.44,
       "durationRange": "18分钟+"
     }
   ],
   "144": [
     {
-      "winRate": 44.93,
-      "intervalRate": 41.57,
+      "winRate": 44.87,
+      "intervalRate": 41.56,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 46.57,
-      "intervalRate": 48.83,
+      "winRate": 46.53,
+      "intervalRate": 48.84,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.12,
-      "intervalRate": 9.59,
+      "winRate": 47.01,
+      "intervalRate": 9.6,
       "durationRange": "18分钟+"
     }
   ],
   "142": [
     {
-      "winRate": 46.27,
+      "winRate": 46.41,
       "intervalRate": 39.59,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 46.83,
-      "intervalRate": 49.99,
+      "winRate": 46.74,
+      "intervalRate": 50.01,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.1,
+      "winRate": 49.52,
       "intervalRate": 10.41,
       "durationRange": "18分钟+"
     }
   ],
   "148": [
     {
-      "winRate": 41.72,
-      "intervalRate": 38.89,
+      "winRate": 41.71,
+      "intervalRate": 38.93,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 45.81,
-      "intervalRate": 49.83,
+      "winRate": 45.85,
+      "intervalRate": 49.75,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.09,
-      "intervalRate": 11.27,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "149": [
-    {
-      "winRate": 47.66,
-      "intervalRate": 37.94,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 51.73,
-      "intervalRate": 51.01,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 50.52,
-      "intervalRate": 11.06,
+      "winRate": 50.15,
+      "intervalRate": 11.31,
       "durationRange": "18分钟+"
     }
   ],
   "146": [
     {
-      "winRate": 55.9,
-      "intervalRate": 37.02,
+      "winRate": 55.85,
+      "intervalRate": 36.69,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.36,
-      "intervalRate": 50.97,
+      "winRate": 51.28,
+      "intervalRate": 51.43,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.86,
-      "intervalRate": 12.01,
+      "winRate": 53.17,
+      "intervalRate": 11.87,
       "durationRange": "18分钟+"
     }
   ],
-  "152": [
+  "149": [
     {
-      "winRate": 46.94,
-      "intervalRate": 38.6,
+      "winRate": 47.53,
+      "intervalRate": 37.97,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.07,
-      "intervalRate": 50.45,
+      "winRate": 51.67,
+      "intervalRate": 51.05,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.6,
-      "intervalRate": 10.95,
+      "winRate": 50.51,
+      "intervalRate": 10.98,
       "durationRange": "18分钟+"
     }
   ],
   "154": [
     {
-      "winRate": 55.46,
-      "intervalRate": 35.99,
+      "winRate": 55.49,
+      "intervalRate": 35.63,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.01,
-      "intervalRate": 51.77,
+      "winRate": 51.33,
+      "intervalRate": 52.01,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.12,
-      "intervalRate": 12.25,
+      "winRate": 51.86,
+      "intervalRate": 12.35,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "152": [
+    {
+      "winRate": 47.07,
+      "intervalRate": 38.65,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 47.19,
+      "intervalRate": 50.38,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 47.42,
+      "intervalRate": 10.97,
       "durationRange": "18分钟+"
     }
   ],
   "153": [
     {
-      "winRate": 46.21,
-      "intervalRate": 32.79,
+      "winRate": 46.13,
+      "intervalRate": 32.82,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.12,
-      "intervalRate": 53.39,
+      "winRate": 49.03,
+      "intervalRate": 53.45,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.36,
-      "intervalRate": 13.81,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "151": [
-    {
-      "winRate": 44.7,
-      "intervalRate": 37.12,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.37,
-      "intervalRate": 51.69,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 51.01,
-      "intervalRate": 11.19,
+      "winRate": 52.04,
+      "intervalRate": 13.73,
       "durationRange": "18分钟+"
     }
   ],
   "157": [
     {
-      "winRate": 54.75,
-      "intervalRate": 41.57,
+      "winRate": 55.06,
+      "intervalRate": 41.36,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.6,
-      "intervalRate": 48.49,
+      "winRate": 49.52,
+      "intervalRate": 48.76,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 46.91,
-      "intervalRate": 9.93,
+      "winRate": 46.15,
+      "intervalRate": 9.88,
       "durationRange": "18分钟+"
     }
   ],
-  "150": [
+  "151": [
     {
-      "winRate": 50.19,
-      "intervalRate": 40.01,
+      "winRate": 44.56,
+      "intervalRate": 37.27,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.77,
-      "intervalRate": 49.7,
+      "winRate": 49.26,
+      "intervalRate": 51.59,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.55,
-      "intervalRate": 10.29,
+      "winRate": 50.18,
+      "intervalRate": 11.15,
       "durationRange": "18分钟+"
     }
   ],
   "156": [
     {
-      "winRate": 54.55,
-      "intervalRate": 38.91,
+      "winRate": 54.62,
+      "intervalRate": 38.93,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.71,
-      "intervalRate": 51.18,
+      "winRate": 50.52,
+      "intervalRate": 51.25,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.32,
-      "intervalRate": 9.91,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "166": [
-    {
-      "winRate": 46.14,
-      "intervalRate": 39.43,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 52.99,
-      "intervalRate": 50.23,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 53.61,
-      "intervalRate": 10.35,
+      "winRate": 48.61,
+      "intervalRate": 9.82,
       "durationRange": "18分钟+"
     }
   ],
   "155": [
     {
-      "winRate": 51.86,
-      "intervalRate": 39.49,
+      "winRate": 52.16,
+      "intervalRate": 39.21,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.99,
-      "intervalRate": 50.09,
+      "winRate": 49.06,
+      "intervalRate": 50.3,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.64,
-      "intervalRate": 10.42,
+      "winRate": 47.78,
+      "intervalRate": 10.49,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "166": [
+    {
+      "winRate": 46.45,
+      "intervalRate": 39.11,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 53.16,
+      "intervalRate": 50.61,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 52.3,
+      "intervalRate": 10.29,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "150": [
+    {
+      "winRate": 49.85,
+      "intervalRate": 39.6,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.91,
+      "intervalRate": 49.81,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 53.26,
+      "intervalRate": 10.59,
       "durationRange": "18分钟+"
     }
   ],
   "163": [
     {
-      "winRate": 53.12,
-      "intervalRate": 39.9,
+      "winRate": 53.18,
+      "intervalRate": 39.77,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.44,
-      "intervalRate": 49.71,
+      "winRate": 50,
+      "intervalRate": 49.76,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.01,
-      "intervalRate": 10.39,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "167": [
-    {
-      "winRate": 49.52,
-      "intervalRate": 38.31,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.54,
-      "intervalRate": 50.92,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 49.73,
-      "intervalRate": 10.77,
+      "winRate": 48.82,
+      "intervalRate": 10.47,
       "durationRange": "18分钟+"
     }
   ],
   "162": [
     {
-      "winRate": 48.77,
-      "intervalRate": 36.66,
+      "winRate": 48.6,
+      "intervalRate": 36.67,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.53,
-      "intervalRate": 51.39,
+      "winRate": 49.49,
+      "intervalRate": 51.29,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.31,
-      "intervalRate": 11.95,
+      "winRate": 50.69,
+      "intervalRate": 12.05,
       "durationRange": "18分钟+"
     }
   ],
-  "169": [
+  "167": [
     {
-      "winRate": 48.24,
-      "intervalRate": 42.59,
+      "winRate": 48.97,
+      "intervalRate": 37.99,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.15,
-      "intervalRate": 48.85,
+      "winRate": 49.71,
+      "intervalRate": 51.27,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.91,
-      "intervalRate": 8.56,
+      "winRate": 49.7,
+      "intervalRate": 10.75,
       "durationRange": "18分钟+"
     }
   ],
   "159": [
     {
-      "winRate": 45.01,
-      "intervalRate": 41.41,
+      "winRate": 45.19,
+      "intervalRate": 41.71,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.99,
-      "intervalRate": 49.01,
+      "winRate": 47.91,
+      "intervalRate": 48.79,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.74,
-      "intervalRate": 9.58,
+      "winRate": 47.76,
+      "intervalRate": 9.51,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "169": [
+    {
+      "winRate": 47.92,
+      "intervalRate": 42.65,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 51.32,
+      "intervalRate": 48.82,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 49.18,
+      "intervalRate": 8.53,
       "durationRange": "18分钟+"
     }
   ],
   "168": [
     {
-      "winRate": 48.31,
-      "intervalRate": 35.01,
+      "winRate": 48.27,
+      "intervalRate": 34.94,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.96,
-      "intervalRate": 52.38,
+      "winRate": 50.94,
+      "intervalRate": 52.22,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.89,
-      "intervalRate": 12.61,
+      "winRate": 49.64,
+      "intervalRate": 12.84,
       "durationRange": "18分钟+"
     }
   ],
   "172": [
     {
-      "winRate": 47.67,
-      "intervalRate": 40.79,
+      "winRate": 47.53,
+      "intervalRate": 40.45,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.07,
-      "intervalRate": 49.31,
+      "winRate": 50.79,
+      "intervalRate": 49.62,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.8,
-      "intervalRate": 9.9,
+      "winRate": 53.06,
+      "intervalRate": 9.93,
       "durationRange": "18分钟+"
     }
   ],
   "170": [
     {
-      "winRate": 49.47,
-      "intervalRate": 39.37,
+      "winRate": 49.39,
+      "intervalRate": 39.57,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.98,
-      "intervalRate": 49.82,
+      "winRate": 50.76,
+      "intervalRate": 49.59,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 55.3,
-      "intervalRate": 10.81,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "176": [
-    {
-      "winRate": 49.77,
-      "intervalRate": 43.57,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.7,
-      "intervalRate": 47.94,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 49.45,
-      "intervalRate": 8.49,
+      "winRate": 54.77,
+      "intervalRate": 10.83,
       "durationRange": "18分钟+"
     }
   ],
   "173": [
     {
-      "winRate": 53.74,
-      "intervalRate": 37.19,
+      "winRate": 53.57,
+      "intervalRate": 37.15,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.53,
-      "intervalRate": 51.35,
+      "winRate": 48.37,
+      "intervalRate": 51.39,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.06,
-      "intervalRate": 11.45,
+      "winRate": 49.83,
+      "intervalRate": 11.47,
       "durationRange": "18分钟+"
     }
   ],
   "178": [
     {
-      "winRate": 46.2,
-      "intervalRate": 36.33,
+      "winRate": 46.46,
+      "intervalRate": 36.29,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.71,
-      "intervalRate": 52.1,
+      "winRate": 48.46,
+      "intervalRate": 52.05,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 45.71,
-      "intervalRate": 11.57,
+      "winRate": 46.17,
+      "intervalRate": 11.67,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "176": [
+    {
+      "winRate": 49.98,
+      "intervalRate": 43.54,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 51.13,
+      "intervalRate": 48.02,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 48.47,
+      "intervalRate": 8.44,
       "durationRange": "18分钟+"
     }
   ],
   "171": [
     {
-      "winRate": 45.44,
-      "intervalRate": 37.87,
+      "winRate": 45.35,
+      "intervalRate": 37.54,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.48,
-      "intervalRate": 51.08,
+      "winRate": 48.42,
+      "intervalRate": 51.29,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.75,
-      "intervalRate": 11.05,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "177": [
-    {
-      "winRate": 48.66,
-      "intervalRate": 40.17,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 51.29,
-      "intervalRate": 49.52,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 54.69,
-      "intervalRate": 10.31,
+      "winRate": 49.66,
+      "intervalRate": 11.17,
       "durationRange": "18分钟+"
     }
   ],
   "180": [
     {
-      "winRate": 42.81,
-      "intervalRate": 34.77,
+      "winRate": 42.84,
+      "intervalRate": 34.51,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.04,
-      "intervalRate": 52.91,
+      "winRate": 50.55,
+      "intervalRate": 53,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.69,
-      "intervalRate": 12.31,
+      "winRate": 53.59,
+      "intervalRate": 12.49,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "177": [
+    {
+      "winRate": 49.09,
+      "intervalRate": 40.07,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 51.56,
+      "intervalRate": 49.57,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 54.67,
+      "intervalRate": 10.35,
       "durationRange": "18分钟+"
     }
   ],
   "174": [
     {
-      "winRate": 48.5,
-      "intervalRate": 38.75,
+      "winRate": 48.09,
+      "intervalRate": 38.54,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.76,
-      "intervalRate": 50.41,
+      "winRate": 48.21,
+      "intervalRate": 50.64,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.7,
-      "intervalRate": 10.85,
+      "winRate": 48.18,
+      "intervalRate": 10.82,
       "durationRange": "18分钟+"
     }
   ],
   "179": [
     {
-      "winRate": 47.79,
-      "intervalRate": 33.29,
+      "winRate": 48.21,
+      "intervalRate": 33.33,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.62,
-      "intervalRate": 52.94,
+      "winRate": 50.42,
+      "intervalRate": 52.87,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.27,
-      "intervalRate": 13.77,
+      "winRate": 51.5,
+      "intervalRate": 13.8,
       "durationRange": "18分钟+"
     }
   ],
   "175": [
     {
-      "winRate": 47.64,
-      "intervalRate": 36.81,
+      "winRate": 47.63,
+      "intervalRate": 36.73,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.26,
-      "intervalRate": 51.8,
+      "winRate": 48.2,
+      "intervalRate": 51.93,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 45.52,
-      "intervalRate": 11.39,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "190": [
-    {
-      "winRate": 51.98,
-      "intervalRate": 40.64,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.98,
-      "intervalRate": 49.7,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 54,
-      "intervalRate": 9.66,
+      "winRate": 45.89,
+      "intervalRate": 11.35,
       "durationRange": "18分钟+"
     }
   ],
   "183": [
     {
-      "winRate": 50.67,
-      "intervalRate": 34.05,
+      "winRate": 50.5,
+      "intervalRate": 34.07,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 53.73,
-      "intervalRate": 53.01,
+      "winRate": 53.6,
+      "intervalRate": 52.93,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.17,
-      "intervalRate": 12.94,
+      "winRate": 52.67,
+      "intervalRate": 13,
       "durationRange": "18分钟+"
     }
   ],
   "187": [
     {
-      "winRate": 48.05,
-      "intervalRate": 33.89,
+      "winRate": 47.95,
+      "intervalRate": 33.85,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.77,
-      "intervalRate": 53.69,
+      "winRate": 47.92,
+      "intervalRate": 53.75,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 45.73,
-      "intervalRate": 12.42,
+      "winRate": 45.65,
+      "intervalRate": 12.4,
       "durationRange": "18分钟+"
     }
   ],
-  "182": [
+  "190": [
     {
-      "winRate": 48.83,
-      "intervalRate": 36.25,
+      "winRate": 51.85,
+      "intervalRate": 40.44,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.02,
-      "intervalRate": 51.46,
+      "winRate": 51.03,
+      "intervalRate": 49.84,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.52,
-      "intervalRate": 12.29,
+      "winRate": 53.42,
+      "intervalRate": 9.72,
       "durationRange": "18分钟+"
     }
   ],
   "186": [
     {
-      "winRate": 52.69,
-      "intervalRate": 38.38,
+      "winRate": 52.87,
+      "intervalRate": 38.4,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 52.6,
-      "intervalRate": 50.57,
+      "winRate": 52.64,
+      "intervalRate": 50.54,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.6,
-      "intervalRate": 11.05,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "189": [
-    {
-      "winRate": 51.55,
-      "intervalRate": 37.1,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 53.78,
-      "intervalRate": 51.79,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 54.41,
-      "intervalRate": 11.11,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "184": [
-    {
-      "winRate": 46.58,
-      "intervalRate": 43.65,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 46.55,
-      "intervalRate": 48.34,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 49.79,
-      "intervalRate": 8.01,
+      "winRate": 48.35,
+      "intervalRate": 11.06,
       "durationRange": "18分钟+"
     }
   ],
   "191": [
     {
-      "winRate": 55.92,
-      "intervalRate": 35.76,
+      "winRate": 55.43,
+      "intervalRate": 35.52,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.49,
-      "intervalRate": 51.14,
+      "winRate": 51,
+      "intervalRate": 51.34,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.97,
-      "intervalRate": 13.1,
+      "winRate": 52.65,
+      "intervalRate": 13.14,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "182": [
+    {
+      "winRate": 48.82,
+      "intervalRate": 36.59,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 47.78,
+      "intervalRate": 51.29,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 51.24,
+      "intervalRate": 12.13,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "189": [
+    {
+      "winRate": 51.66,
+      "intervalRate": 37.09,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 54.15,
+      "intervalRate": 51.77,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 54.25,
+      "intervalRate": 11.15,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "184": [
+    {
+      "winRate": 46.42,
+      "intervalRate": 43.69,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 46.53,
+      "intervalRate": 48.36,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 49.37,
+      "intervalRate": 7.95,
       "durationRange": "18分钟+"
     }
   ],
   "192": [
     {
-      "winRate": 49.7,
-      "intervalRate": 40.12,
+      "winRate": 50,
+      "intervalRate": 40.04,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 53.27,
-      "intervalRate": 49.82,
+      "winRate": 52.97,
+      "intervalRate": 49.78,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.02,
-      "intervalRate": 10.06,
+      "winRate": 51.21,
+      "intervalRate": 10.18,
       "durationRange": "18分钟+"
     }
   ],
   "188": [
     {
-      "winRate": 49.11,
-      "intervalRate": 39.34,
+      "winRate": 49.08,
+      "intervalRate": 39.2,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.31,
-      "intervalRate": 49.72,
+      "winRate": 48.25,
+      "intervalRate": 49.83,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.46,
-      "intervalRate": 10.94,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "198": [
-    {
-      "winRate": 50.26,
-      "intervalRate": 40.8,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 52.36,
-      "intervalRate": 49.86,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 49.54,
-      "intervalRate": 9.34,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "194": [
-    {
-      "winRate": 52.71,
-      "intervalRate": 38.94,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.72,
-      "intervalRate": 50.22,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 50.6,
-      "intervalRate": 10.84,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "195": [
-    {
-      "winRate": 51.71,
-      "intervalRate": 42.21,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.37,
-      "intervalRate": 48.87,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 48.21,
-      "intervalRate": 8.92,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "193": [
-    {
-      "winRate": 45.9,
-      "intervalRate": 37.57,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.32,
-      "intervalRate": 51.67,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 47.09,
-      "intervalRate": 10.76,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "197": [
-    {
-      "winRate": 45.18,
-      "intervalRate": 40.21,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.03,
-      "intervalRate": 49.85,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 48.26,
-      "intervalRate": 9.95,
+      "winRate": 50.21,
+      "intervalRate": 10.97,
       "durationRange": "18分钟+"
     }
   ],
   "196": [
     {
-      "winRate": 44.02,
-      "intervalRate": 36.86,
+      "winRate": 43.85,
+      "intervalRate": 36.59,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.18,
-      "intervalRate": 51.24,
+      "winRate": 50.98,
+      "intervalRate": 51.49,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 55.77,
-      "intervalRate": 11.9,
+      "winRate": 56.27,
+      "intervalRate": 11.92,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "198": [
+    {
+      "winRate": 50.23,
+      "intervalRate": 40.75,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 52.43,
+      "intervalRate": 49.88,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 49.29,
+      "intervalRate": 9.37,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "193": [
+    {
+      "winRate": 45.92,
+      "intervalRate": 36.99,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.31,
+      "intervalRate": 52.07,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 47.04,
+      "intervalRate": 10.94,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "197": [
+    {
+      "winRate": 45.07,
+      "intervalRate": 40.04,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.15,
+      "intervalRate": 49.93,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 48.57,
+      "intervalRate": 10.03,
       "durationRange": "18分钟+"
     }
   ],
   "199": [
     {
-      "winRate": 48.35,
-      "intervalRate": 37.89,
+      "winRate": 48.79,
+      "intervalRate": 37.82,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.56,
-      "intervalRate": 51.57,
+      "winRate": 51.54,
+      "intervalRate": 51.47,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.15,
-      "intervalRate": 10.55,
+      "winRate": 52.4,
+      "intervalRate": 10.71,
       "durationRange": "18分钟+"
     }
   ],
-  "312": [
+  "194": [
     {
-      "winRate": 47.08,
-      "intervalRate": 36.16,
+      "winRate": 53.29,
+      "intervalRate": 38.88,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.17,
-      "intervalRate": 51.73,
+      "winRate": 49.97,
+      "intervalRate": 50.23,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.71,
-      "intervalRate": 12.11,
+      "winRate": 51.24,
+      "intervalRate": 10.89,
       "durationRange": "18分钟+"
     }
   ],
-  "503": [
+  "195": [
     {
-      "winRate": 44.86,
-      "intervalRate": 41.29,
+      "winRate": 51.58,
+      "intervalRate": 41.89,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.19,
-      "intervalRate": 48.83,
+      "winRate": 50.21,
+      "intervalRate": 49.14,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.44,
-      "intervalRate": 9.87,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "502": [
-    {
-      "winRate": 50.8,
-      "intervalRate": 40.57,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 48.49,
-      "intervalRate": 49.44,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 46.47,
-      "intervalRate": 9.98,
+      "winRate": 48.48,
+      "intervalRate": 8.97,
       "durationRange": "18分钟+"
     }
   ],
   "507": [
     {
-      "winRate": 58.31,
-      "intervalRate": 34.85,
+      "winRate": 58.34,
+      "intervalRate": 34.64,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.05,
-      "intervalRate": 52.23,
+      "winRate": 46.81,
+      "intervalRate": 52.41,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 44.22,
-      "intervalRate": 12.91,
+      "winRate": 44.61,
+      "intervalRate": 12.96,
       "durationRange": "18分钟+"
     }
   ],
-  "501": [
+  "312": [
     {
-      "winRate": 39.35,
-      "intervalRate": 42.03,
+      "winRate": 47.06,
+      "intervalRate": 35.81,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.18,
-      "intervalRate": 47.95,
+      "winRate": 48.36,
+      "intervalRate": 51.99,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.56,
-      "intervalRate": 10.03,
+      "winRate": 50.64,
+      "intervalRate": 12.21,
       "durationRange": "18分钟+"
     }
   ],
-  "511": [
+  "503": [
     {
-      "winRate": 48.76,
-      "intervalRate": 39.37,
+      "winRate": 44.59,
+      "intervalRate": 41.02,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 46.96,
-      "intervalRate": 50.3,
+      "winRate": 47.27,
+      "intervalRate": 49.12,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 43.9,
-      "intervalRate": 10.33,
+      "winRate": 49.23,
+      "intervalRate": 9.86,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "502": [
+    {
+      "winRate": 50.71,
+      "intervalRate": 40.26,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 48.64,
+      "intervalRate": 49.65,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 45.84,
+      "intervalRate": 10.09,
       "durationRange": "18分钟+"
     }
   ],
   "510": [
     {
-      "winRate": 54.24,
-      "intervalRate": 39.27,
+      "winRate": 54.11,
+      "intervalRate": 39.09,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.57,
-      "intervalRate": 50.83,
+      "winRate": 50.71,
+      "intervalRate": 50.95,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.55,
-      "intervalRate": 9.9,
+      "winRate": 48.59,
+      "intervalRate": 9.96,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "511": [
+    {
+      "winRate": 48.12,
+      "intervalRate": 39.22,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 47.17,
+      "intervalRate": 50.31,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 45.03,
+      "intervalRate": 10.47,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "501": [
+    {
+      "winRate": 39.33,
+      "intervalRate": 42.03,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 47.2,
+      "intervalRate": 47.98,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 48.49,
+      "intervalRate": 9.99,
       "durationRange": "18分钟+"
     }
   ],
   "506": [
     {
-      "winRate": 50.6,
-      "intervalRate": 39.21,
+      "winRate": 50.65,
+      "intervalRate": 39.23,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 53.32,
-      "intervalRate": 50.84,
+      "winRate": 53.2,
+      "intervalRate": 50.81,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 54.29,
-      "intervalRate": 9.95,
+      "winRate": 54.22,
+      "intervalRate": 9.96,
       "durationRange": "18分钟+"
     }
   ],
   "504": [
     {
-      "winRate": 49.74,
-      "intervalRate": 43.05,
+      "winRate": 49.64,
+      "intervalRate": 43.1,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 44.92,
-      "intervalRate": 47.27,
+      "winRate": 44.83,
+      "intervalRate": 47.19,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 41.53,
-      "intervalRate": 9.68,
+      "winRate": 41.66,
+      "intervalRate": 9.71,
       "durationRange": "18分钟+"
     }
   ],
   "508": [
     {
-      "winRate": 47.63,
-      "intervalRate": 39.32,
+      "winRate": 47.78,
+      "intervalRate": 39.27,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.51,
-      "intervalRate": 50.43,
+      "winRate": 51.49,
+      "intervalRate": 50.47,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.81,
+      "winRate": 54.16,
       "intervalRate": 10.25,
       "durationRange": "18分钟+"
     }
   ],
   "515": [
     {
-      "winRate": 53.41,
-      "intervalRate": 39.27,
+      "winRate": 53.86,
+      "intervalRate": 38.99,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.2,
-      "intervalRate": 50.78,
+      "winRate": 51.26,
+      "intervalRate": 51.11,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.65,
-      "intervalRate": 9.95,
+      "winRate": 49.77,
+      "intervalRate": 9.9,
       "durationRange": "18分钟+"
     }
   ],
   "505": [
     {
-      "winRate": 44.28,
-      "intervalRate": 40.75,
+      "winRate": 44.3,
+      "intervalRate": 40.85,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.25,
-      "intervalRate": 49.39,
+      "winRate": 49.18,
+      "intervalRate": 49.32,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.9,
-      "intervalRate": 9.85,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "513": [
-    {
-      "winRate": 53.28,
-      "intervalRate": 43.96,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.78,
-      "intervalRate": 48.57,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 49.02,
-      "intervalRate": 7.47,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "518": [
-    {
-      "winRate": 50.3,
-      "intervalRate": 40.32,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.38,
-      "intervalRate": 49.36,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 50.35,
-      "intervalRate": 10.32,
+      "winRate": 47.73,
+      "intervalRate": 9.83,
       "durationRange": "18分钟+"
     }
   ],
   "517": [
     {
-      "winRate": 50.84,
-      "intervalRate": 38.76,
+      "winRate": 50.67,
+      "intervalRate": 38.61,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.76,
-      "intervalRate": 50.45,
+      "winRate": 51.6,
+      "intervalRate": 50.53,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.8,
-      "intervalRate": 10.79,
+      "winRate": 51.04,
+      "intervalRate": 10.85,
       "durationRange": "18分钟+"
     }
   ],
-  "519": [
+  "513": [
     {
-      "winRate": 51.19,
-      "intervalRate": 38.29,
+      "winRate": 53.18,
+      "intervalRate": 43.8,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.12,
-      "intervalRate": 50.85,
+      "winRate": 50.86,
+      "intervalRate": 48.57,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.52,
-      "intervalRate": 10.86,
+      "winRate": 49,
+      "intervalRate": 7.63,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "518": [
+    {
+      "winRate": 50.67,
+      "intervalRate": 39.93,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.36,
+      "intervalRate": 49.76,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 50.81,
+      "intervalRate": 10.31,
       "durationRange": "18分钟+"
     }
   ],
   "514": [
     {
-      "winRate": 45.98,
-      "intervalRate": 34.89,
+      "winRate": 46.07,
+      "intervalRate": 34.86,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.84,
-      "intervalRate": 52.75,
+      "winRate": 50.73,
+      "intervalRate": 52.74,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.99,
-      "intervalRate": 12.36,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "509": [
-    {
-      "winRate": 57.19,
-      "intervalRate": 37.64,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 52.13,
-      "intervalRate": 51.31,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 50.54,
-      "intervalRate": 11.05,
+      "winRate": 53.82,
+      "intervalRate": 12.4,
       "durationRange": "18分钟+"
     }
   ],
   "523": [
     {
-      "winRate": 54.99,
-      "intervalRate": 37.96,
+      "winRate": 55.43,
+      "intervalRate": 37.91,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.87,
+      "intervalRate": 50.94,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 46.44,
+      "intervalRate": 11.15,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "519": [
+    {
+      "winRate": 51.01,
+      "intervalRate": 38.03,
       "durationRange": "0-12分钟"
     },
     {
       "winRate": 50.54,
-      "intervalRate": 50.8,
+      "intervalRate": 51.13,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 46.14,
-      "intervalRate": 11.24,
+      "winRate": 50.66,
+      "intervalRate": 10.84,
       "durationRange": "18分钟+"
     }
   ],
   "521": [
     {
-      "winRate": 50.36,
-      "intervalRate": 44.03,
+      "winRate": 50.16,
+      "intervalRate": 43.81,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.5,
-      "intervalRate": 48.04,
+      "winRate": 51.82,
+      "intervalRate": 48.23,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.3,
-      "intervalRate": 7.93,
+      "winRate": 51.13,
+      "intervalRate": 7.97,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "509": [
+    {
+      "winRate": 57.23,
+      "intervalRate": 37.05,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 52.19,
+      "intervalRate": 51.97,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 50.88,
+      "intervalRate": 10.98,
       "durationRange": "18分钟+"
     }
   ],
   "527": [
     {
-      "winRate": 58.92,
-      "intervalRate": 40.83,
+      "winRate": 58.65,
+      "intervalRate": 40.95,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.37,
+      "winRate": 47.78,
       "intervalRate": 48.51,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 43.05,
-      "intervalRate": 10.65,
+      "winRate": 43.48,
+      "intervalRate": 10.53,
       "durationRange": "18分钟+"
     }
   ],
   "524": [
     {
-      "winRate": 49.8,
+      "winRate": 49.93,
       "intervalRate": 40.23,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 52.1,
-      "intervalRate": 49.9,
+      "winRate": 51.97,
+      "intervalRate": 49.84,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.65,
-      "intervalRate": 9.87,
+      "winRate": 51.31,
+      "intervalRate": 9.93,
       "durationRange": "18分钟+"
     }
   ],
   "522": [
     {
-      "winRate": 47.48,
-      "intervalRate": 35.09,
+      "winRate": 47.54,
+      "intervalRate": 34.97,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.34,
-      "intervalRate": 52.84,
+      "winRate": 50.45,
+      "intervalRate": 52.91,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.21,
-      "intervalRate": 12.07,
+      "winRate": 47.61,
+      "intervalRate": 12.11,
       "durationRange": "18分钟+"
     }
   ],
   "533": [
     {
-      "winRate": 56.38,
-      "intervalRate": 44.69,
+      "winRate": 56.39,
+      "intervalRate": 44.57,
       "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.88,
-      "intervalRate": 47.16,
-      "durationRange": "12-18分钟"
     },
     {
       "winRate": 49.74,
-      "intervalRate": 8.16,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "529": [
-    {
-      "winRate": 52.51,
-      "intervalRate": 36.92,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.84,
-      "intervalRate": 51.81,
+      "intervalRate": 47.12,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.18,
-      "intervalRate": 11.27,
+      "winRate": 49.68,
+      "intervalRate": 8.31,
       "durationRange": "18分钟+"
     }
   ],
   "525": [
     {
-      "winRate": 49.46,
-      "intervalRate": 37.04,
+      "winRate": 49.38,
+      "intervalRate": 36.81,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.18,
-      "intervalRate": 51.72,
+      "winRate": 51.09,
+      "intervalRate": 52,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.33,
-      "intervalRate": 11.24,
+      "winRate": 48.79,
+      "intervalRate": 11.19,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "529": [
+    {
+      "winRate": 52.44,
+      "intervalRate": 36.89,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.93,
+      "intervalRate": 51.83,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 51.06,
+      "intervalRate": 11.28,
       "durationRange": "18分钟+"
     }
   ],
   "528": [
     {
-      "winRate": 47.01,
-      "intervalRate": 37.89,
+      "winRate": 47.02,
+      "intervalRate": 37.73,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.35,
+      "winRate": 50.26,
       "intervalRate": 51.03,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.22,
-      "intervalRate": 11.08,
+      "winRate": 49.02,
+      "intervalRate": 11.25,
       "durationRange": "18分钟+"
     }
   ],
   "537": [
     {
-      "winRate": 47.31,
-      "intervalRate": 40.87,
+      "winRate": 47.55,
+      "intervalRate": 40.37,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.88,
-      "intervalRate": 49.4,
+      "winRate": 49.11,
+      "intervalRate": 49.73,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.82,
-      "intervalRate": 9.73,
+      "winRate": 49.66,
+      "intervalRate": 9.91,
       "durationRange": "18分钟+"
     }
   ],
   "531": [
     {
-      "winRate": 51.99,
-      "intervalRate": 35.65,
+      "winRate": 51.82,
+      "intervalRate": 35.59,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.6,
-      "intervalRate": 52.2,
+      "winRate": 51.71,
+      "intervalRate": 52.14,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 52.93,
-      "intervalRate": 12.15,
+      "winRate": 52.59,
+      "intervalRate": 12.27,
       "durationRange": "18分钟+"
     }
   ],
   "536": [
     {
-      "winRate": 46.9,
-      "intervalRate": 39.67,
+      "winRate": 46.42,
+      "intervalRate": 39.72,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.36,
-      "intervalRate": 50.24,
+      "winRate": 49.22,
+      "intervalRate": 50.19,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.16,
+      "winRate": 51.06,
       "intervalRate": 10.09,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "538": [
-    {
-      "winRate": 48.27,
-      "intervalRate": 36.12,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.47,
-      "intervalRate": 52.04,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 48.76,
-      "intervalRate": 11.84,
       "durationRange": "18分钟+"
     }
   ],
   "540": [
     {
-      "winRate": 46.95,
-      "intervalRate": 36.23,
+      "winRate": 46.86,
+      "intervalRate": 36.04,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.7,
-      "intervalRate": 52.2,
+      "winRate": 47.72,
+      "intervalRate": 52.37,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 45.56,
-      "intervalRate": 11.57,
+      "winRate": 45.57,
+      "intervalRate": 11.59,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "538": [
+    {
+      "winRate": 48.55,
+      "intervalRate": 36.13,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 49.53,
+      "intervalRate": 51.96,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 48.96,
+      "intervalRate": 11.91,
       "durationRange": "18分钟+"
     }
   ],
   "534": [
     {
-      "winRate": 50.6,
-      "intervalRate": 40.58,
+      "winRate": 50.54,
+      "intervalRate": 40.46,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.71,
-      "intervalRate": 49.53,
+      "winRate": 48.83,
+      "intervalRate": 49.59,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 46.86,
-      "intervalRate": 9.89,
+      "winRate": 47.09,
+      "intervalRate": 9.95,
       "durationRange": "18分钟+"
     }
   ],
   "542": [
     {
-      "winRate": 50.54,
-      "intervalRate": 38.69,
+      "winRate": 50.9,
+      "intervalRate": 38.65,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.18,
-      "intervalRate": 50.35,
+      "winRate": 48.46,
+      "intervalRate": 50.5,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.28,
-      "intervalRate": 10.96,
+      "winRate": 50.49,
+      "intervalRate": 10.85,
       "durationRange": "18分钟+"
     }
   ],
   "549": [
     {
-      "winRate": 42.31,
-      "intervalRate": 39.22,
+      "winRate": 42.5,
+      "intervalRate": 39.09,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 46.86,
-      "intervalRate": 50.55,
+      "winRate": 47.18,
+      "intervalRate": 50.65,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.58,
-      "intervalRate": 10.23,
+      "winRate": 49.74,
+      "intervalRate": 10.27,
       "durationRange": "18分钟+"
     }
   ],
   "544": [
     {
-      "winRate": 46.78,
-      "intervalRate": 37.27,
+      "winRate": 47.17,
+      "intervalRate": 37.23,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.06,
-      "intervalRate": 51.66,
+      "winRate": 47.93,
+      "intervalRate": 51.55,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.21,
-      "intervalRate": 11.07,
+      "winRate": 49.52,
+      "intervalRate": 11.23,
       "durationRange": "18分钟+"
     }
   ],
   "545": [
     {
-      "winRate": 45.05,
-      "intervalRate": 39.68,
+      "winRate": 45.26,
+      "intervalRate": 39.64,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.8,
-      "intervalRate": 50.14,
+      "winRate": 50.85,
+      "intervalRate": 50.29,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 53.38,
-      "intervalRate": 10.18,
+      "winRate": 52.52,
+      "intervalRate": 10.07,
       "durationRange": "18分钟+"
     }
   ],
   "550": [
     {
-      "winRate": 49.11,
-      "intervalRate": 38.42,
+      "winRate": 49.56,
+      "intervalRate": 38.29,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.88,
-      "intervalRate": 50.67,
+      "winRate": 48.17,
+      "intervalRate": 50.83,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.11,
-      "intervalRate": 10.91,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "547": [
-    {
-      "winRate": 48.43,
-      "intervalRate": 40.47,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 49.47,
-      "intervalRate": 49.63,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 50.4,
-      "intervalRate": 9.89,
+      "winRate": 48.41,
+      "intervalRate": 10.88,
       "durationRange": "18分钟+"
     }
   ],
   "548": [
     {
-      "winRate": 51.87,
-      "intervalRate": 38.27,
+      "winRate": 51.98,
+      "intervalRate": 38.23,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 52.03,
-      "intervalRate": 51.19,
+      "winRate": 52.11,
+      "intervalRate": 51.1,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 48.94,
-      "intervalRate": 10.55,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "564": [
-    {
-      "winRate": 50.53,
-      "intervalRate": 37.69,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 50.21,
-      "intervalRate": 51.32,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 53.34,
-      "intervalRate": 10.99,
+      "winRate": 49.2,
+      "intervalRate": 10.68,
       "durationRange": "18分钟+"
     }
   ],
   "563": [
     {
-      "winRate": 52.55,
-      "intervalRate": 35.39,
+      "winRate": 52.63,
+      "intervalRate": 35.14,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 47.72,
-      "intervalRate": 51.75,
+      "winRate": 47.49,
+      "intervalRate": 51.99,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 45.83,
-      "intervalRate": 12.86,
+      "winRate": 46.97,
+      "intervalRate": 12.87,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "547": [
+    {
+      "winRate": 48.15,
+      "intervalRate": 40.55,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 49.52,
+      "intervalRate": 49.53,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 50.07,
+      "intervalRate": 9.92,
       "durationRange": "18分钟+"
     }
   ],
   "558": [
     {
-      "winRate": 48.79,
-      "intervalRate": 41.11,
+      "winRate": 49.03,
+      "intervalRate": 40.99,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.73,
+      "winRate": 49.1,
       "intervalRate": 48.65,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.16,
-      "intervalRate": 10.23,
+      "winRate": 49.32,
+      "intervalRate": 10.35,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "564": [
+    {
+      "winRate": 50.82,
+      "intervalRate": 37.58,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 50.36,
+      "intervalRate": 51.43,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 53.31,
+      "intervalRate": 10.99,
       "durationRange": "18分钟+"
     }
   ],
   "581": [
     {
-      "winRate": 47.33,
-      "intervalRate": 39.31,
+      "winRate": 47.48,
+      "intervalRate": 39.19,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.25,
-      "intervalRate": 50.53,
+      "winRate": 49.42,
+      "intervalRate": 50.63,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 49.24,
-      "intervalRate": 10.15,
+      "winRate": 49.54,
+      "intervalRate": 10.19,
       "durationRange": "18分钟+"
     }
   ],
   "577": [
     {
-      "winRate": 51.05,
-      "intervalRate": 41.97,
+      "winRate": 50.91,
+      "intervalRate": 41.67,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 51.14,
-      "intervalRate": 49.03,
+      "winRate": 51.1,
+      "intervalRate": 49.23,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 50.75,
-      "intervalRate": 9,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "584": [
-    {
-      "winRate": 49.07,
-      "intervalRate": 38.65,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 47.48,
-      "intervalRate": 50.12,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 46.65,
-      "intervalRate": 11.23,
-      "durationRange": "18分钟+"
-    }
-  ],
-  "583": [
-    {
-      "winRate": 47.5,
-      "intervalRate": 37.87,
-      "durationRange": "0-12分钟"
-    },
-    {
-      "winRate": 51.15,
-      "intervalRate": 51.53,
-      "durationRange": "12-18分钟"
-    },
-    {
-      "winRate": 50.5,
-      "intervalRate": 10.6,
+      "winRate": 50.54,
+      "intervalRate": 9.1,
       "durationRange": "18分钟+"
     }
   ],
   "646": [
     {
-      "winRate": 47.02,
-      "intervalRate": 41.55,
+      "winRate": 46.39,
+      "intervalRate": 41.7,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 49.02,
-      "intervalRate": 48.78,
+      "winRate": 48.73,
+      "intervalRate": 48.54,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 47.75,
-      "intervalRate": 9.67,
+      "winRate": 48.13,
+      "intervalRate": 9.76,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "583": [
+    {
+      "winRate": 47.59,
+      "intervalRate": 37.79,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 51.17,
+      "intervalRate": 51.51,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 50.25,
+      "intervalRate": 10.69,
+      "durationRange": "18分钟+"
+    }
+  ],
+  "584": [
+    {
+      "winRate": 48.97,
+      "intervalRate": 38.62,
+      "durationRange": "0-12分钟"
+    },
+    {
+      "winRate": 47.4,
+      "intervalRate": 50.2,
+      "durationRange": "12-18分钟"
+    },
+    {
+      "winRate": 45.96,
+      "intervalRate": 11.18,
       "durationRange": "18分钟+"
     }
   ],
   "582": [
     {
-      "winRate": 43.06,
-      "intervalRate": 38.99,
+      "winRate": 43.15,
+      "intervalRate": 39.03,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 48.57,
-      "intervalRate": 51.03,
+      "winRate": 48.56,
+      "intervalRate": 51.01,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.7,
-      "intervalRate": 9.98,
+      "winRate": 52.04,
+      "intervalRate": 9.97,
       "durationRange": "18分钟+"
     }
   ],
   "585": [
     {
-      "winRate": 47.5,
-      "intervalRate": 44.23,
+      "winRate": 47.47,
+      "intervalRate": 43.94,
       "durationRange": "0-12分钟"
     },
     {
-      "winRate": 50.66,
-      "intervalRate": 47.47,
+      "winRate": 50.65,
+      "intervalRate": 47.66,
       "durationRange": "12-18分钟"
     },
     {
-      "winRate": 51.02,
-      "intervalRate": 8.3,
+      "winRate": 51.03,
+      "intervalRate": 8.4,
       "durationRange": "18分钟+"
     }
   ]
