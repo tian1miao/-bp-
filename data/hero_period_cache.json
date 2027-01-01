@@ -1,2296 +1,2296 @@
 {
   "108": [
     {
-      "winRate": 52.74,
-      "intervalRate": 19.9,
+      "winRate": 52.1,
+      "intervalRate": 19.65,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.89,
-      "intervalRate": 58.54,
+      "winRate": 49.22,
+      "intervalRate": 58.62,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.53,
-      "intervalRate": 21.56,
+      "winRate": 49.96,
+      "intervalRate": 21.73,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "112": [
+    {
+      "winRate": 56.35,
+      "intervalRate": 19.79,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 51.27,
+      "intervalRate": 59.21,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 51.76,
+      "intervalRate": 20.99,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "105": [
     {
-      "winRate": 43.39,
-      "intervalRate": 18.51,
+      "winRate": 42.56,
+      "intervalRate": 18.23,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 45.04,
-      "intervalRate": 59.12,
+      "winRate": 45.14,
+      "intervalRate": 59.07,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.58,
+      "winRate": 48.09,
+      "intervalRate": 22.69,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "107": [
+    {
+      "winRate": 38.34,
+      "intervalRate": 18.04,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 46.22,
+      "intervalRate": 59.59,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 48.07,
       "intervalRate": 22.37,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "109": [
     {
-      "winRate": 41.92,
-      "intervalRate": 23.38,
+      "winRate": 41.98,
+      "intervalRate": 23.44,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 46.12,
-      "intervalRate": 58.49,
+      "winRate": 46.15,
+      "intervalRate": 58.53,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.72,
-      "intervalRate": 18.13,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "107": [
-    {
-      "winRate": 38.54,
-      "intervalRate": 18.33,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 46.54,
-      "intervalRate": 59.65,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 48.69,
-      "intervalRate": 22.02,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "112": [
-    {
-      "winRate": 56.55,
-      "intervalRate": 19.84,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 51.24,
-      "intervalRate": 59.39,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 52.01,
-      "intervalRate": 20.77,
+      "winRate": 50.55,
+      "intervalRate": 18.03,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "111": [
     {
-      "winRate": 58.14,
-      "intervalRate": 21.99,
+      "winRate": 57.9,
+      "intervalRate": 21.81,
       "durationRange": "前期（0-11 分钟）"
     },
     {
       "winRate": 52.11,
-      "intervalRate": 58.59,
+      "intervalRate": 58.68,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.22,
-      "intervalRate": 19.42,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "110": [
-    {
-      "winRate": 44.23,
-      "intervalRate": 20.62,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 46.03,
-      "intervalRate": 58.07,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.66,
-      "intervalRate": 21.31,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "106": [
-    {
-      "winRate": 50.96,
-      "intervalRate": 21.22,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.82,
-      "intervalRate": 58.59,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.36,
-      "intervalRate": 20.19,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "117": [
-    {
-      "winRate": 52.61,
-      "intervalRate": 20.34,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 50.43,
-      "intervalRate": 59.09,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.16,
-      "intervalRate": 20.57,
+      "winRate": 49.44,
+      "intervalRate": 19.51,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "113": [
     {
-      "winRate": 47.5,
-      "intervalRate": 17.43,
+      "winRate": 47.16,
+      "intervalRate": 17.47,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.86,
-      "intervalRate": 58.35,
+      "winRate": 51.03,
+      "intervalRate": 58.2,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.28,
-      "intervalRate": 24.22,
+      "winRate": 51.38,
+      "intervalRate": 24.33,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "110": [
+    {
+      "winRate": 44.03,
+      "intervalRate": 20.53,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 46.3,
+      "intervalRate": 58.27,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 51.05,
+      "intervalRate": 21.19,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "106": [
+    {
+      "winRate": 50.73,
+      "intervalRate": 21.18,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 47.56,
+      "intervalRate": 58.74,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 47.86,
+      "intervalRate": 20.07,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "117": [
+    {
+      "winRate": 52.24,
+      "intervalRate": 20.06,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.08,
+      "intervalRate": 59.12,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 47.52,
+      "intervalRate": 20.82,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "115": [
     {
-      "winRate": 51.15,
-      "intervalRate": 22.83,
+      "winRate": 51.31,
+      "intervalRate": 22.59,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.15,
-      "intervalRate": 59.63,
+      "winRate": 50.21,
+      "intervalRate": 59.85,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.18,
-      "intervalRate": 17.53,
+      "winRate": 50.53,
+      "intervalRate": 17.56,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "119": [
     {
-      "winRate": 46.59,
-      "intervalRate": 21.92,
+      "winRate": 46.48,
+      "intervalRate": 21.77,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.15,
-      "intervalRate": 59.49,
+      "winRate": 50.4,
+      "intervalRate": 59.59,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.03,
-      "intervalRate": 18.59,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "114": [
-    {
-      "winRate": 50.22,
-      "intervalRate": 23.77,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.95,
-      "intervalRate": 58.01,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 51.74,
-      "intervalRate": 18.22,
+      "winRate": 52.11,
+      "intervalRate": 18.64,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "120": [
     {
-      "winRate": 41.65,
-      "intervalRate": 20.41,
+      "winRate": 40.98,
+      "intervalRate": 20.47,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.12,
-      "intervalRate": 60.45,
+      "winRate": 47.34,
+      "intervalRate": 60.05,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.17,
-      "intervalRate": 19.15,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "118": [
-    {
-      "winRate": 45.42,
-      "intervalRate": 20.07,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 50.27,
-      "intervalRate": 58.93,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.6,
-      "intervalRate": 21,
+      "winRate": 50.74,
+      "intervalRate": 19.49,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "116": [
     {
-      "winRate": 43.11,
-      "intervalRate": 22.31,
+      "winRate": 43.15,
+      "intervalRate": 22.25,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.15,
-      "intervalRate": 59.33,
+      "winRate": 52.16,
+      "intervalRate": 59.2,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 53.45,
-      "intervalRate": 18.36,
+      "winRate": 53.5,
+      "intervalRate": 18.55,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "126": [
+  "114": [
     {
-      "winRate": 57.22,
-      "intervalRate": 20.54,
+      "winRate": 49.9,
+      "intervalRate": 23.69,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.92,
-      "intervalRate": 59.08,
+      "winRate": 48.3,
+      "intervalRate": 58.03,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.65,
-      "intervalRate": 20.38,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "121": [
-    {
-      "winRate": 54.74,
-      "intervalRate": 23.41,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 51.89,
-      "intervalRate": 58.33,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 44.43,
-      "intervalRate": 18.26,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "123": [
-    {
-      "winRate": 41.3,
-      "intervalRate": 19.95,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 45.27,
-      "intervalRate": 58.47,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.73,
-      "intervalRate": 21.58,
+      "winRate": 51.08,
+      "intervalRate": 18.29,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "167": [
     {
-      "winRate": 48.94,
-      "intervalRate": 19.41,
+      "winRate": 48.43,
+      "intervalRate": 19.34,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.95,
-      "intervalRate": 60.01,
+      "winRate": 48.81,
+      "intervalRate": 59.99,
       "durationRange": "中期（11-16 分钟）"
     },
     {
       "winRate": 50.47,
-      "intervalRate": 20.59,
+      "intervalRate": 20.67,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "123": [
+    {
+      "winRate": 41.4,
+      "intervalRate": 19.95,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 45.23,
+      "intervalRate": 58.39,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 47.04,
+      "intervalRate": 21.65,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "121": [
+    {
+      "winRate": 55.48,
+      "intervalRate": 23.25,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 51.57,
+      "intervalRate": 58.53,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 44.68,
+      "intervalRate": 18.22,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "118": [
+    {
+      "winRate": 44.94,
+      "intervalRate": 20.09,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.4,
+      "intervalRate": 58.92,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.52,
+      "intervalRate": 20.99,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "126": [
+    {
+      "winRate": 56.72,
+      "intervalRate": 20.42,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 52.97,
+      "intervalRate": 59.02,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 48.31,
+      "intervalRate": 20.57,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "124": [
     {
-      "winRate": 60.55,
-      "intervalRate": 20.25,
+      "winRate": 60.42,
+      "intervalRate": 20.19,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.1,
-      "intervalRate": 59.43,
+      "winRate": 49.91,
+      "intervalRate": 59.37,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.77,
-      "intervalRate": 20.33,
+      "winRate": 49.17,
+      "intervalRate": 20.43,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "128": [
     {
-      "winRate": 47.46,
-      "intervalRate": 21.15,
+      "winRate": 47.87,
+      "intervalRate": 20.92,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.52,
-      "intervalRate": 59.39,
+      "winRate": 49.43,
+      "intervalRate": 59.33,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.44,
-      "intervalRate": 19.46,
+      "winRate": 50.67,
+      "intervalRate": 19.75,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "127": [
     {
-      "winRate": 45.08,
-      "intervalRate": 18.21,
+      "winRate": 44.3,
+      "intervalRate": 18.19,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.59,
-      "intervalRate": 58.33,
+      "winRate": 47.56,
+      "intervalRate": 58.1,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.64,
-      "intervalRate": 23.46,
+      "winRate": 48.54,
+      "intervalRate": 23.71,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "132": [
     {
-      "winRate": 44.38,
-      "intervalRate": 18.81,
+      "winRate": 44.96,
+      "intervalRate": 18.92,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.69,
-      "intervalRate": 59.08,
+      "winRate": 50.77,
+      "intervalRate": 59.05,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.11,
-      "intervalRate": 22.11,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "133": [
-    {
-      "winRate": 49.43,
-      "intervalRate": 23.25,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 48.99,
-      "intervalRate": 58.31,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 48.77,
-      "intervalRate": 18.44,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "130": [
-    {
-      "winRate": 40.11,
-      "intervalRate": 18.8,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 48.01,
-      "intervalRate": 60.25,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 53.85,
-      "intervalRate": 20.95,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "135": [
-    {
-      "winRate": 46.55,
-      "intervalRate": 19.1,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 48.31,
-      "intervalRate": 59.4,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 48.67,
-      "intervalRate": 21.5,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "131": [
-    {
-      "winRate": 47.85,
-      "intervalRate": 16.75,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 49.33,
-      "intervalRate": 60.07,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 52.59,
-      "intervalRate": 23.19,
+      "winRate": 49.03,
+      "intervalRate": 22.03,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "129": [
     {
-      "winRate": 48.51,
-      "intervalRate": 22.19,
+      "winRate": 48.42,
+      "intervalRate": 22.1,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 53.21,
-      "intervalRate": 58.31,
+      "winRate": 53.24,
+      "intervalRate": 58.2,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.89,
-      "intervalRate": 19.49,
+      "winRate": 50.8,
+      "intervalRate": 19.7,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "134": [
+  "131": [
     {
-      "winRate": 51.8,
-      "intervalRate": 20.51,
+      "winRate": 47.39,
+      "intervalRate": 16.63,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.49,
-      "intervalRate": 58.97,
+      "winRate": 49.51,
+      "intervalRate": 60.1,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.77,
-      "intervalRate": 20.52,
+      "winRate": 52.33,
+      "intervalRate": 23.27,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "136": [
+  "130": [
     {
-      "winRate": 55.73,
-      "intervalRate": 20,
+      "winRate": 41.27,
+      "intervalRate": 18.9,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.43,
-      "intervalRate": 58.55,
+      "winRate": 48.38,
+      "intervalRate": 60.26,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 45.85,
-      "intervalRate": 21.45,
+      "winRate": 53.52,
+      "intervalRate": 20.84,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "139": [
     {
-      "winRate": 44.38,
-      "intervalRate": 23.39,
+      "winRate": 44.39,
+      "intervalRate": 23.23,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.64,
-      "intervalRate": 57.91,
+      "winRate": 49.48,
+      "intervalRate": 57.97,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 56.77,
-      "intervalRate": 18.71,
+      "winRate": 56.42,
+      "intervalRate": 18.8,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "136": [
+    {
+      "winRate": 56.5,
+      "intervalRate": 19.94,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.52,
+      "intervalRate": 58.7,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 46,
+      "intervalRate": 21.36,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "135": [
+    {
+      "winRate": 46.31,
+      "intervalRate": 18.79,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.34,
+      "intervalRate": 59.53,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 48.88,
+      "intervalRate": 21.67,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "134": [
+    {
+      "winRate": 51.22,
+      "intervalRate": 20.24,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.84,
+      "intervalRate": 59.01,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.71,
+      "intervalRate": 20.75,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "133": [
+    {
+      "winRate": 49.34,
+      "intervalRate": 23.19,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.84,
+      "intervalRate": 58.21,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 48.67,
+      "intervalRate": 18.6,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "140": [
     {
-      "winRate": 56.09,
-      "intervalRate": 19.62,
+      "winRate": 56.98,
+      "intervalRate": 19.25,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.01,
-      "intervalRate": 58.63,
+      "winRate": 51.82,
+      "intervalRate": 58.43,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.08,
-      "intervalRate": 21.74,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "141": [
-    {
-      "winRate": 47.53,
-      "intervalRate": 21.56,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 53.73,
-      "intervalRate": 60.09,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 55.32,
-      "intervalRate": 18.35,
+      "winRate": 49.25,
+      "intervalRate": 22.32,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "144": [
     {
-      "winRate": 41.86,
-      "intervalRate": 22.69,
+      "winRate": 41.76,
+      "intervalRate": 22.64,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 46.66,
-      "intervalRate": 59.12,
+      "winRate": 46.71,
+      "intervalRate": 59.15,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 46.66,
-      "intervalRate": 18.19,
+      "winRate": 46.71,
+      "intervalRate": 18.21,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "148": [
+  "141": [
     {
-      "winRate": 39.77,
-      "intervalRate": 20.85,
+      "winRate": 48.28,
+      "intervalRate": 21.57,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 43.71,
-      "intervalRate": 57.84,
+      "winRate": 54,
+      "intervalRate": 60.23,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.56,
-      "intervalRate": 21.31,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "142": [
-    {
-      "winRate": 46.9,
-      "intervalRate": 20.13,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.55,
-      "intervalRate": 59.36,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 48.81,
-      "intervalRate": 20.51,
+      "winRate": 55.36,
+      "intervalRate": 18.21,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "146": [
     {
-      "winRate": 59.37,
-      "intervalRate": 18.64,
+      "winRate": 58.19,
+      "intervalRate": 18.77,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.86,
-      "intervalRate": 59.28,
+      "winRate": 53.1,
+      "intervalRate": 58.93,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.96,
-      "intervalRate": 22.08,
+      "winRate": 52.11,
+      "intervalRate": 22.3,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "148": [
+    {
+      "winRate": 40.07,
+      "intervalRate": 20.71,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 43.69,
+      "intervalRate": 58.03,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.74,
+      "intervalRate": 21.26,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "149": [
     {
-      "winRate": 47.45,
-      "intervalRate": 20.29,
+      "winRate": 46.8,
+      "intervalRate": 20.1,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.8,
-      "intervalRate": 58.74,
+      "winRate": 49.29,
+      "intervalRate": 58.72,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.47,
-      "intervalRate": 20.97,
+      "winRate": 50.53,
+      "intervalRate": 21.18,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "152": [
     {
-      "winRate": 47.9,
-      "intervalRate": 20.99,
+      "winRate": 48.42,
+      "intervalRate": 20.9,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.53,
-      "intervalRate": 58.72,
+      "winRate": 49.72,
+      "intervalRate": 58.83,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 46.78,
-      "intervalRate": 20.29,
+      "winRate": 46.97,
+      "intervalRate": 20.27,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "142": [
+    {
+      "winRate": 46.95,
+      "intervalRate": 20.11,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 47.65,
+      "intervalRate": 59.33,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 49.32,
+      "intervalRate": 20.56,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "153": [
     {
-      "winRate": 42.45,
-      "intervalRate": 16.55,
+      "winRate": 41.98,
+      "intervalRate": 16.58,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.06,
-      "intervalRate": 58.03,
+      "winRate": 49.29,
+      "intervalRate": 58.01,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.22,
-      "intervalRate": 25.42,
+      "winRate": 51.57,
+      "intervalRate": 25.41,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "157": [
     {
-      "winRate": 56.77,
-      "intervalRate": 23.21,
+      "winRate": 57.2,
+      "intervalRate": 23.24,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.52,
-      "intervalRate": 57.47,
+      "winRate": 50.77,
+      "intervalRate": 57.22,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 47.15,
-      "intervalRate": 19.33,
+      "winRate": 47.19,
+      "intervalRate": 19.54,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "154": [
     {
-      "winRate": 57.56,
-      "intervalRate": 18.68,
+      "winRate": 56.88,
+      "intervalRate": 18.58,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.57,
-      "intervalRate": 58.72,
+      "winRate": 51.33,
+      "intervalRate": 58.7,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.31,
-      "intervalRate": 22.6,
+      "winRate": 50.97,
+      "intervalRate": 22.72,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "156": [
     {
-      "winRate": 55.07,
-      "intervalRate": 21.55,
+      "winRate": 54.84,
+      "intervalRate": 21.49,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.62,
-      "intervalRate": 59.84,
+      "winRate": 52.6,
+      "intervalRate": 59.71,
       "durationRange": "中期（11-16 分钟）"
     },
     {
       "winRate": 48.28,
-      "intervalRate": 18.61,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "166": [
-    {
-      "winRate": 43.6,
-      "intervalRate": 20.57,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 49.73,
-      "intervalRate": 59.5,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 51.54,
-      "intervalRate": 19.93,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "150": [
-    {
-      "winRate": 46.63,
-      "intervalRate": 20.96,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 49.28,
-      "intervalRate": 58.88,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 53.21,
-      "intervalRate": 20.16,
+      "intervalRate": 18.79,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "163": [
     {
-      "winRate": 50.6,
-      "intervalRate": 21.67,
+      "winRate": 50.87,
+      "intervalRate": 21.39,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.69,
-      "intervalRate": 58.29,
+      "winRate": 52.61,
+      "intervalRate": 58.17,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 47.22,
-      "intervalRate": 20.03,
+      "winRate": 47.36,
+      "intervalRate": 20.44,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "169": [
+  "166": [
     {
-      "winRate": 47.62,
-      "intervalRate": 23.25,
+      "winRate": 43.88,
+      "intervalRate": 20.15,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.88,
-      "intervalRate": 58.72,
+      "winRate": 49.96,
+      "intervalRate": 59.56,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.22,
-      "intervalRate": 18.03,
+      "winRate": 51.12,
+      "intervalRate": 20.29,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "162": [
     {
-      "winRate": 47.53,
-      "intervalRate": 17.84,
+      "winRate": 47.75,
+      "intervalRate": 17.79,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.41,
-      "intervalRate": 59.47,
+      "winRate": 49.73,
+      "intervalRate": 59.48,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.81,
-      "intervalRate": 22.69,
+      "winRate": 51,
+      "intervalRate": 22.73,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "169": [
+    {
+      "winRate": 47.91,
+      "intervalRate": 23.13,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.71,
+      "intervalRate": 58.75,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.61,
+      "intervalRate": 18.13,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "150": [
+    {
+      "winRate": 46.72,
+      "intervalRate": 20.83,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 49.03,
+      "intervalRate": 58.82,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 53.87,
+      "intervalRate": 20.35,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "173": [
     {
-      "winRate": 54.13,
-      "intervalRate": 19.2,
+      "winRate": 53.32,
+      "intervalRate": 18.99,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.22,
-      "intervalRate": 59.33,
+      "winRate": 49.44,
+      "intervalRate": 59.41,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 47.89,
-      "intervalRate": 21.47,
+      "winRate": 47.85,
+      "intervalRate": 21.59,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "168": [
     {
-      "winRate": 47.34,
+      "winRate": 47.62,
       "intervalRate": 16.66,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.46,
-      "intervalRate": 59.11,
+      "winRate": 50.48,
+      "intervalRate": 59.22,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.91,
-      "intervalRate": 24.23,
+      "winRate": 50.86,
+      "intervalRate": 24.12,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "174": [
     {
-      "winRate": 50.27,
+      "winRate": 49.44,
       "intervalRate": 20.07,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.09,
-      "intervalRate": 59.43,
+      "winRate": 48.99,
+      "intervalRate": 59.09,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.2,
-      "intervalRate": 20.5,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "178": [
-    {
-      "winRate": 46.36,
-      "intervalRate": 18.52,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.51,
-      "intervalRate": 59.54,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 46.07,
-      "intervalRate": 21.94,
+      "winRate": 48.77,
+      "intervalRate": 20.85,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "170": [
     {
-      "winRate": 47.52,
-      "intervalRate": 20.41,
+      "winRate": 47.12,
+      "intervalRate": 20.46,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.95,
-      "intervalRate": 58.59,
+      "winRate": 49.74,
+      "intervalRate": 58.68,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.56,
-      "intervalRate": 21,
+      "winRate": 51.26,
+      "intervalRate": 20.86,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "175": [
+  "178": [
     {
-      "winRate": 47.94,
-      "intervalRate": 18.75,
+      "winRate": 46.87,
+      "intervalRate": 18.29,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 46.69,
-      "intervalRate": 59.77,
+      "winRate": 47.38,
+      "intervalRate": 59.56,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 46.45,
-      "intervalRate": 21.49,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "183": [
-    {
-      "winRate": 48.88,
-      "intervalRate": 15.75,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 53.28,
-      "intervalRate": 60.15,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 54.02,
-      "intervalRate": 24.1,
+      "winRate": 46.75,
+      "intervalRate": 22.15,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "186": [
     {
-      "winRate": 52.56,
-      "intervalRate": 20.44,
+      "winRate": 52.78,
+      "intervalRate": 20.29,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.64,
-      "intervalRate": 58.78,
+      "winRate": 52.87,
+      "intervalRate": 58.82,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.32,
-      "intervalRate": 20.78,
+      "winRate": 49.86,
+      "intervalRate": 20.89,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "180": [
     {
-      "winRate": 40.63,
-      "intervalRate": 17.62,
+      "winRate": 40.85,
+      "intervalRate": 17.31,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.77,
-      "intervalRate": 59.28,
+      "winRate": 48.81,
+      "intervalRate": 59.38,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.17,
-      "intervalRate": 23.1,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "190": [
-    {
-      "winRate": 50.48,
-      "intervalRate": 21.94,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 52.2,
-      "intervalRate": 59.19,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 53.98,
-      "intervalRate": 18.87,
+      "winRate": 51.45,
+      "intervalRate": 23.31,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "171": [
     {
-      "winRate": 43.88,
-      "intervalRate": 19.61,
+      "winRate": 44.31,
+      "intervalRate": 19.51,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.91,
-      "intervalRate": 59.06,
+      "winRate": 48.16,
+      "intervalRate": 58.93,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.27,
-      "intervalRate": 21.34,
+      "winRate": 48.62,
+      "intervalRate": 21.55,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "183": [
+    {
+      "winRate": 48.42,
+      "intervalRate": 15.79,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 53.01,
+      "intervalRate": 60.09,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 53.9,
+      "intervalRate": 24.12,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "175": [
+    {
+      "winRate": 48.09,
+      "intervalRate": 18.48,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 46.81,
+      "intervalRate": 59.75,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 46.79,
+      "intervalRate": 21.77,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "190": [
+    {
+      "winRate": 49.91,
+      "intervalRate": 21.65,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 52.17,
+      "intervalRate": 59.39,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 52.98,
+      "intervalRate": 18.96,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "184": [
     {
-      "winRate": 45.67,
-      "intervalRate": 24.42,
+      "winRate": 45.58,
+      "intervalRate": 24.41,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 46.47,
-      "intervalRate": 59.05,
+      "winRate": 46.67,
+      "intervalRate": 59.09,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.35,
-      "intervalRate": 16.53,
+      "winRate": 48.42,
+      "intervalRate": 16.49,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "191": [
     {
-      "winRate": 57.08,
-      "intervalRate": 18.11,
+      "winRate": 57.38,
+      "intervalRate": 17.95,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 53.26,
-      "intervalRate": 58.51,
+      "winRate": 53.37,
+      "intervalRate": 58.18,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.22,
-      "intervalRate": 23.38,
+      "winRate": 52.55,
+      "intervalRate": 23.87,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "192": [
     {
-      "winRate": 49.71,
-      "intervalRate": 20.85,
+      "winRate": 49.34,
+      "intervalRate": 20.65,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.32,
-      "intervalRate": 59.93,
+      "winRate": 50.92,
+      "intervalRate": 59.92,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 53.59,
-      "intervalRate": 19.22,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "182": [
-    {
-      "winRate": 50.66,
-      "intervalRate": 18.78,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 46.69,
-      "intervalRate": 58.63,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 49.72,
-      "intervalRate": 22.59,
+      "winRate": 53.28,
+      "intervalRate": 19.43,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "187": [
     {
-      "winRate": 46.96,
-      "intervalRate": 18.1,
+      "winRate": 47.06,
+      "intervalRate": 18.23,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.58,
-      "intervalRate": 58.24,
+      "winRate": 48.64,
+      "intervalRate": 58.22,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 46.97,
-      "intervalRate": 23.66,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "189": [
-    {
-      "winRate": 51.04,
-      "intervalRate": 19.62,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 53.27,
-      "intervalRate": 58.51,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 53.4,
-      "intervalRate": 21.87,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "195": [
-    {
-      "winRate": 52.96,
-      "intervalRate": 23.47,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 50.23,
-      "intervalRate": 58.64,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 49.62,
-      "intervalRate": 17.88,
+      "winRate": 47.03,
+      "intervalRate": 23.55,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "193": [
     {
-      "winRate": 43.43,
-      "intervalRate": 18.68,
+      "winRate": 44.27,
+      "intervalRate": 18.61,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.23,
+      "winRate": 49.98,
       "intervalRate": 60.18,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.26,
-      "intervalRate": 21.14,
+      "winRate": 49.14,
+      "intervalRate": 21.21,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "189": [
+    {
+      "winRate": 50.76,
+      "intervalRate": 19.74,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 53.29,
+      "intervalRate": 58.29,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 52.91,
+      "intervalRate": 21.97,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "182": [
+    {
+      "winRate": 50.62,
+      "intervalRate": 18.43,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 46.78,
+      "intervalRate": 58.73,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 49.64,
+      "intervalRate": 22.85,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "196": [
     {
-      "winRate": 40.85,
-      "intervalRate": 18.72,
+      "winRate": 40.43,
+      "intervalRate": 18.43,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.79,
-      "intervalRate": 58.75,
+      "winRate": 49.86,
+      "intervalRate": 58.8,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 54.23,
-      "intervalRate": 22.54,
+      "winRate": 55.14,
+      "intervalRate": 22.78,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "195": [
+    {
+      "winRate": 53.13,
+      "intervalRate": 22.89,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.15,
+      "intervalRate": 58.74,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 49.58,
+      "intervalRate": 18.37,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "198": [
     {
-      "winRate": 46.68,
-      "intervalRate": 21.27,
+      "winRate": 46.01,
+      "intervalRate": 21.03,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.7,
-      "intervalRate": 59.91,
+      "winRate": 52.63,
+      "intervalRate": 60.01,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 53.31,
-      "intervalRate": 18.82,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "176": [
-    {
-      "winRate": 46.87,
-      "intervalRate": 24.05,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 49.88,
-      "intervalRate": 58.88,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.3,
-      "intervalRate": 17.07,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "179": [
-    {
-      "winRate": 47.81,
-      "intervalRate": 16.27,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 50.11,
-      "intervalRate": 58.86,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.94,
-      "intervalRate": 24.87,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "503": [
-    {
-      "winRate": 45.09,
-      "intervalRate": 22.88,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.74,
-      "intervalRate": 58.32,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.84,
-      "intervalRate": 18.8,
+      "winRate": 52.79,
+      "intervalRate": 18.97,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "199": [
     {
-      "winRate": 47.58,
-      "intervalRate": 20.21,
+      "winRate": 47.77,
+      "intervalRate": 20.15,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.11,
-      "intervalRate": 59.3,
+      "winRate": 51.1,
+      "intervalRate": 59.13,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.2,
-      "intervalRate": 20.49,
+      "winRate": 50.55,
+      "intervalRate": 20.72,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "176": [
+    {
+      "winRate": 47.07,
+      "intervalRate": 23.74,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.04,
+      "intervalRate": 58.92,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.39,
+      "intervalRate": 17.34,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "179": [
+    {
+      "winRate": 47.68,
+      "intervalRate": 15.86,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.05,
+      "intervalRate": 58.92,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 51.15,
+      "intervalRate": 25.22,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "502": [
     {
-      "winRate": 51.37,
-      "intervalRate": 21.72,
+      "winRate": 51.77,
+      "intervalRate": 21.63,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.39,
-      "intervalRate": 58.64,
+      "winRate": 49.75,
+      "intervalRate": 58.82,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.29,
-      "intervalRate": 19.63,
+      "winRate": 48.8,
+      "intervalRate": 19.55,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "197": [
     {
-      "winRate": 43.86,
-      "intervalRate": 21.29,
+      "winRate": 43.41,
+      "intervalRate": 21.1,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.34,
-      "intervalRate": 58.92,
+      "winRate": 47.56,
+      "intervalRate": 58.71,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.56,
-      "intervalRate": 19.79,
+      "winRate": 48.98,
+      "intervalRate": 20.19,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "194": [
     {
-      "winRate": 55.81,
-      "intervalRate": 20.55,
+      "winRate": 55.51,
+      "intervalRate": 20.41,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.91,
-      "intervalRate": 58.98,
+      "winRate": 50.35,
+      "intervalRate": 59.05,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.67,
-      "intervalRate": 20.47,
+      "winRate": 49.39,
+      "intervalRate": 20.54,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "503": [
+    {
+      "winRate": 45.27,
+      "intervalRate": 22.57,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 47.79,
+      "intervalRate": 58.5,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 47.75,
+      "intervalRate": 18.94,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "125": [
     {
-      "winRate": 53.42,
-      "intervalRate": 18.21,
+      "winRate": 53.8,
+      "intervalRate": 18.02,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.15,
-      "intervalRate": 58.47,
+      "winRate": 50.65,
+      "intervalRate": 58.51,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 53.83,
-      "intervalRate": 23.32,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "501": [
-    {
-      "winRate": 36.6,
-      "intervalRate": 24.87,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 45.54,
-      "intervalRate": 56.49,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 48.8,
-      "intervalRate": 18.65,
+      "winRate": 54.03,
+      "intervalRate": 23.48,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "510": [
     {
-      "winRate": 56.17,
-      "intervalRate": 20.81,
+      "winRate": 56.3,
+      "intervalRate": 20.64,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.66,
-      "intervalRate": 59.33,
+      "winRate": 51.95,
+      "intervalRate": 59.38,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.56,
-      "intervalRate": 19.87,
+      "winRate": 50.15,
+      "intervalRate": 19.98,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "501": [
+    {
+      "winRate": 36.61,
+      "intervalRate": 24.93,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 45.56,
+      "intervalRate": 56.49,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 48.8,
+      "intervalRate": 18.58,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "504": [
     {
-      "winRate": 50.51,
-      "intervalRate": 26.16,
+      "winRate": 50.52,
+      "intervalRate": 26.03,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 45.55,
-      "intervalRate": 55.99,
+      "winRate": 45.4,
+      "intervalRate": 56.07,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 42.76,
-      "intervalRate": 17.85,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "515": [
-    {
-      "winRate": 53.87,
-      "intervalRate": 20.51,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 52.48,
-      "intervalRate": 60,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 51.11,
-      "intervalRate": 19.49,
+      "winRate": 42.53,
+      "intervalRate": 17.9,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "137": [
     {
-      "winRate": 49.27,
-      "intervalRate": 17.71,
+      "winRate": 48.77,
+      "intervalRate": 17.69,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.1,
-      "intervalRate": 60.37,
+      "winRate": 50.2,
+      "intervalRate": 60.44,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 54.11,
-      "intervalRate": 21.92,
+      "winRate": 53.64,
+      "intervalRate": 21.87,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "507": [
+  "515": [
     {
-      "winRate": 61.86,
-      "intervalRate": 17.9,
+      "winRate": 54.12,
+      "intervalRate": 20.33,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.64,
-      "intervalRate": 58.58,
+      "winRate": 52.63,
+      "intervalRate": 60.01,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 46.11,
-      "intervalRate": 23.52,
+      "winRate": 50.99,
+      "intervalRate": 19.66,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "312": [
     {
-      "winRate": 45.22,
-      "intervalRate": 18.04,
+      "winRate": 44.79,
+      "intervalRate": 17.87,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 46.95,
-      "intervalRate": 59.12,
+      "winRate": 46.93,
+      "intervalRate": 58.87,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.02,
-      "intervalRate": 22.84,
+      "winRate": 49.99,
+      "intervalRate": 23.27,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "508": [
     {
       "winRate": 46.4,
-      "intervalRate": 21.11,
+      "intervalRate": 21.01,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.79,
-      "intervalRate": 58.7,
+      "winRate": 49.74,
+      "intervalRate": 58.77,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 54.34,
-      "intervalRate": 20.19,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "511": [
-    {
-      "winRate": 49.92,
-      "intervalRate": 21.34,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.56,
-      "intervalRate": 59.13,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 45.17,
-      "intervalRate": 19.53,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "513": [
-    {
-      "winRate": 55.83,
-      "intervalRate": 23.37,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 52.94,
-      "intervalRate": 60.08,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.04,
-      "intervalRate": 16.55,
+      "winRate": 53.99,
+      "intervalRate": 20.23,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "509": [
     {
-      "winRate": 58.26,
-      "intervalRate": 19.18,
+      "winRate": 58.6,
+      "intervalRate": 19.1,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.59,
-      "intervalRate": 58.73,
+      "winRate": 52.8,
+      "intervalRate": 58.65,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 53.46,
-      "intervalRate": 22.09,
+      "winRate": 53.73,
+      "intervalRate": 22.25,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "507": [
+    {
+      "winRate": 61.47,
+      "intervalRate": 17.65,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.99,
+      "intervalRate": 58.51,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 46.29,
+      "intervalRate": 23.84,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "511": [
+    {
+      "winRate": 50.08,
+      "intervalRate": 21.03,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.15,
+      "intervalRate": 59.12,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 45.48,
+      "intervalRate": 19.85,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "513": [
+    {
+      "winRate": 55.79,
+      "intervalRate": 23.19,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 52.68,
+      "intervalRate": 60.21,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 46.81,
+      "intervalRate": 16.59,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "523": [
     {
-      "winRate": 55.38,
-      "intervalRate": 21.26,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 52.02,
-      "intervalRate": 57.39,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.78,
-      "intervalRate": 21.35,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "506": [
-    {
-      "winRate": 48.71,
-      "intervalRate": 21.12,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 53.08,
-      "intervalRate": 59.59,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 53.27,
-      "intervalRate": 19.29,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "505": [
-    {
-      "winRate": 40.74,
-      "intervalRate": 22.35,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 48.06,
-      "intervalRate": 57.43,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 47.15,
-      "intervalRate": 20.22,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "518": [
-    {
-      "winRate": 48.53,
+      "winRate": 56.64,
       "intervalRate": 21.19,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.79,
-      "intervalRate": 58.93,
+      "winRate": 52.12,
+      "intervalRate": 57.25,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.87,
-      "intervalRate": 19.88,
+      "winRate": 48.39,
+      "intervalRate": 21.56,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "529": [
     {
-      "winRate": 50.81,
-      "intervalRate": 19.34,
+      "winRate": 51.39,
+      "intervalRate": 19.37,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.89,
-      "intervalRate": 58.83,
+      "winRate": 49.9,
+      "intervalRate": 58.87,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.92,
-      "intervalRate": 21.83,
+      "winRate": 52.14,
+      "intervalRate": 21.76,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "525": [
+  "505": [
     {
-      "winRate": 49.59,
-      "intervalRate": 19.34,
+      "winRate": 40.97,
+      "intervalRate": 22.41,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.4,
-      "intervalRate": 59.21,
+      "winRate": 48.17,
+      "intervalRate": 57.29,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.26,
-      "intervalRate": 21.46,
+      "winRate": 47.31,
+      "intervalRate": 20.31,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "527": [
+  "506": [
     {
-      "winRate": 60.99,
-      "intervalRate": 21.65,
+      "winRate": 48.92,
+      "intervalRate": 20.95,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.75,
-      "intervalRate": 58.29,
+      "winRate": 53.08,
+      "intervalRate": 59.56,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 45.05,
-      "intervalRate": 20.05,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "524": [
-    {
-      "winRate": 52.52,
-      "intervalRate": 21.16,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 53.12,
-      "intervalRate": 59.46,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 51.7,
-      "intervalRate": 19.38,
+      "winRate": 53.83,
+      "intervalRate": 19.49,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "522": [
     {
-      "winRate": 44.34,
-      "intervalRate": 17.44,
+      "winRate": 44.7,
+      "intervalRate": 17.35,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.86,
-      "intervalRate": 59.47,
+      "winRate": 48.52,
+      "intervalRate": 59.34,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.02,
-      "intervalRate": 23.09,
+      "winRate": 48.1,
+      "intervalRate": 23.31,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "531": [
+  "527": [
     {
-      "winRate": 52.93,
-      "intervalRate": 17.89,
+      "winRate": 61.32,
+      "intervalRate": 21.89,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.32,
-      "intervalRate": 59.56,
+      "winRate": 51.03,
+      "intervalRate": 57.93,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.61,
-      "intervalRate": 22.55,
+      "winRate": 44.88,
+      "intervalRate": 20.19,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "518": [
+    {
+      "winRate": 48.91,
+      "intervalRate": 21.12,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 52,
+      "intervalRate": 58.91,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.03,
+      "intervalRate": 19.98,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "524": [
+    {
+      "winRate": 52.94,
+      "intervalRate": 20.85,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 53.24,
+      "intervalRate": 59.38,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 52.21,
+      "intervalRate": 19.77,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "525": [
+    {
+      "winRate": 48.68,
+      "intervalRate": 19.14,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.44,
+      "intervalRate": 59.37,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 51.03,
+      "intervalRate": 21.5,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "536": [
     {
-      "winRate": 48.64,
-      "intervalRate": 20.29,
+      "winRate": 48.46,
+      "intervalRate": 20.32,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.02,
-      "intervalRate": 59.71,
+      "winRate": 48.85,
+      "intervalRate": 59.41,
       "durationRange": "中期（11-16 分钟）"
     },
     {
       "winRate": 48.9,
-      "intervalRate": 20,
+      "intervalRate": 20.27,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "531": [
+    {
+      "winRate": 53.35,
+      "intervalRate": 17.65,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 51.56,
+      "intervalRate": 59.42,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.82,
+      "intervalRate": 22.94,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "533": [
     {
-      "winRate": 61.79,
-      "intervalRate": 25.66,
+      "winRate": 61.87,
+      "intervalRate": 25.36,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.16,
-      "intervalRate": 57.21,
+      "winRate": 51.13,
+      "intervalRate": 57.19,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.56,
-      "intervalRate": 17.13,
+      "winRate": 49.18,
+      "intervalRate": 17.45,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "537": [
     {
-      "winRate": 45.62,
-      "intervalRate": 21.67,
+      "winRate": 46.98,
+      "intervalRate": 21.5,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.73,
-      "intervalRate": 58.63,
+      "winRate": 48.75,
+      "intervalRate": 58.73,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.14,
-      "intervalRate": 19.69,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "528": [
-    {
-      "winRate": 45.32,
-      "intervalRate": 19.23,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 49.11,
-      "intervalRate": 59.04,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 52.42,
-      "intervalRate": 21.73,
+      "winRate": 50.49,
+      "intervalRate": 19.77,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "538": [
     {
-      "winRate": 45.99,
-      "intervalRate": 17.63,
+      "winRate": 45.56,
+      "intervalRate": 17.56,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.33,
-      "intervalRate": 59.98,
+      "winRate": 48.61,
+      "intervalRate": 60.01,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.42,
-      "intervalRate": 22.39,
+      "winRate": 49.9,
+      "intervalRate": 22.43,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "155": [
     {
-      "winRate": 51.45,
-      "intervalRate": 21.18,
+      "winRate": 51.19,
+      "intervalRate": 21.11,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.92,
-      "intervalRate": 58.9,
+      "winRate": 49.15,
+      "intervalRate": 58.97,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.36,
+      "winRate": 49.6,
       "intervalRate": 19.92,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "542": [
+  "528": [
     {
-      "winRate": 49.82,
-      "intervalRate": 21.01,
+      "winRate": 45.2,
+      "intervalRate": 19.16,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.34,
-      "intervalRate": 58.58,
+      "winRate": 49.11,
+      "intervalRate": 58.85,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.59,
-      "intervalRate": 20.41,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "540": [
-    {
-      "winRate": 46.63,
-      "intervalRate": 18.89,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.72,
-      "intervalRate": 59.34,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 46.6,
-      "intervalRate": 21.77,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "521": [
-    {
-      "winRate": 50.34,
-      "intervalRate": 24.38,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 52.44,
-      "intervalRate": 59.03,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.88,
-      "intervalRate": 16.59,
+      "winRate": 52.08,
+      "intervalRate": 21.99,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "548": [
     {
-      "winRate": 51.23,
-      "intervalRate": 20.55,
+      "winRate": 51.02,
+      "intervalRate": 20.1,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 52.02,
-      "intervalRate": 59.05,
+      "winRate": 52.15,
+      "intervalRate": 59.16,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.3,
-      "intervalRate": 20.4,
+      "winRate": 49.13,
+      "intervalRate": 20.74,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "542": [
+    {
+      "winRate": 50.22,
+      "intervalRate": 20.98,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.26,
+      "intervalRate": 58.47,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 48.35,
+      "intervalRate": 20.54,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "521": [
+    {
+      "winRate": 50.81,
+      "intervalRate": 24.18,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 51.84,
+      "intervalRate": 59.16,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.78,
+      "intervalRate": 16.66,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "540": [
+    {
+      "winRate": 46.44,
+      "intervalRate": 18.85,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 47.94,
+      "intervalRate": 59.32,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 46.9,
+      "intervalRate": 21.83,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "534": [
     {
-      "winRate": 50.02,
-      "intervalRate": 20.73,
+      "winRate": 50.71,
+      "intervalRate": 20.56,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.72,
-      "intervalRate": 59.71,
+      "winRate": 49.44,
+      "intervalRate": 59.48,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 47.27,
-      "intervalRate": 19.56,
+      "winRate": 48.06,
+      "intervalRate": 19.96,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "544": [
     {
-      "winRate": 46.47,
-      "intervalRate": 18.72,
+      "winRate": 47.61,
+      "intervalRate": 19.13,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.35,
-      "intervalRate": 59.28,
+      "winRate": 47.9,
+      "intervalRate": 58.96,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.88,
-      "intervalRate": 22,
+      "winRate": 49.38,
+      "intervalRate": 21.91,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "564": [
     {
-      "winRate": 50.18,
-      "intervalRate": 20.3,
+      "winRate": 50.13,
+      "intervalRate": 20.31,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.25,
-      "intervalRate": 59.28,
+      "winRate": 50.08,
+      "intervalRate": 59.33,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.13,
-      "intervalRate": 20.42,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "563": [
-    {
-      "winRate": 55.99,
-      "intervalRate": 18.37,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 48.65,
-      "intervalRate": 58.49,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 43.94,
-      "intervalRate": 23.14,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "545": [
-    {
-      "winRate": 44.54,
-      "intervalRate": 21.27,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 48.45,
-      "intervalRate": 59.11,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 51.28,
-      "intervalRate": 19.62,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "519": [
-    {
-      "winRate": 51.95,
-      "intervalRate": 19.76,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 50.65,
-      "intervalRate": 59.15,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.54,
-      "intervalRate": 21.09,
+      "winRate": 51.19,
+      "intervalRate": 20.37,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "517": [
     {
-      "winRate": 51.99,
-      "intervalRate": 20.58,
+      "winRate": 51.89,
+      "intervalRate": 20.67,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.75,
-      "intervalRate": 58.73,
+      "winRate": 51.66,
+      "intervalRate": 58.5,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.27,
-      "intervalRate": 20.69,
+      "winRate": 50.19,
+      "intervalRate": 20.83,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "545": [
+    {
+      "winRate": 45.05,
+      "intervalRate": 21.11,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.44,
+      "intervalRate": 59.24,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.17,
+      "intervalRate": 19.64,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "563": [
+    {
+      "winRate": 55.74,
+      "intervalRate": 18.01,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.95,
+      "intervalRate": 58.86,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 44.02,
+      "intervalRate": 23.13,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "519": [
+    {
+      "winRate": 52.28,
+      "intervalRate": 19.65,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.84,
+      "intervalRate": 59.07,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.5,
+      "intervalRate": 21.27,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "581": [
     {
-      "winRate": 48.45,
-      "intervalRate": 20.9,
+      "winRate": 48.44,
+      "intervalRate": 20.89,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.57,
-      "intervalRate": 59.49,
+      "winRate": 47.64,
+      "intervalRate": 59.41,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.31,
-      "intervalRate": 19.61,
+      "winRate": 51.1,
+      "intervalRate": 19.7,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "514": [
     {
-      "winRate": 41.56,
-      "intervalRate": 17.9,
+      "winRate": 42.07,
+      "intervalRate": 17.95,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.97,
-      "intervalRate": 59.19,
+      "winRate": 48.92,
+      "intervalRate": 59.05,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 53.78,
-      "intervalRate": 22.91,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "558": [
-    {
-      "winRate": 50.06,
-      "intervalRate": 21.17,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 50.2,
-      "intervalRate": 58.43,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 49.89,
-      "intervalRate": 20.39,
+      "winRate": 53.33,
+      "intervalRate": 23,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "159": [
     {
-      "winRate": 43.67,
-      "intervalRate": 23.95,
+      "winRate": 43.5,
+      "intervalRate": 23.99,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 47.24,
-      "intervalRate": 58.12,
+      "winRate": 47.17,
+      "intervalRate": 58.07,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 47.75,
-      "intervalRate": 17.93,
+      "winRate": 47.94,
+      "intervalRate": 17.94,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "558": [
+    {
+      "winRate": 51.39,
+      "intervalRate": 20.9,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 50.08,
+      "intervalRate": 58.56,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 49.24,
+      "intervalRate": 20.54,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "582": [
     {
-      "winRate": 42.38,
-      "intervalRate": 20.99,
+      "winRate": 42.55,
+      "intervalRate": 21.09,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 46.49,
-      "intervalRate": 59.49,
+      "winRate": 46.6,
+      "intervalRate": 59.46,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.02,
-      "intervalRate": 19.52,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "550": [
-    {
-      "winRate": 50.63,
-      "intervalRate": 18.92,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 47.75,
-      "intervalRate": 59.43,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 49.31,
-      "intervalRate": 21.65,
+      "winRate": 51.92,
+      "intervalRate": 19.45,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "177": [
     {
-      "winRate": 47.25,
-      "intervalRate": 20.27,
+      "winRate": 47.86,
+      "intervalRate": 20.29,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.39,
-      "intervalRate": 59.39,
+      "winRate": 50.49,
+      "intervalRate": 59.41,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.61,
-      "intervalRate": 20.34,
+      "winRate": 53.42,
+      "intervalRate": 20.29,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "550": [
+    {
+      "winRate": 50.56,
+      "intervalRate": 18.46,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 47.8,
+      "intervalRate": 59.64,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 49.53,
+      "intervalRate": 21.9,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "172": [
     {
-      "winRate": 46.74,
-      "intervalRate": 22.39,
+      "winRate": 47.16,
+      "intervalRate": 22.31,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.99,
-      "intervalRate": 58.25,
+      "winRate": 50.49,
+      "intervalRate": 58.29,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.98,
-      "intervalRate": 19.35,
+      "winRate": 54.41,
+      "intervalRate": 19.41,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "549": [
+    {
+      "winRate": 45.65,
+      "intervalRate": 20.45,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 46.48,
+      "intervalRate": 58.93,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 49.82,
+      "intervalRate": 20.62,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "151": [
     {
-      "winRate": 43.08,
-      "intervalRate": 19.02,
+      "winRate": 43.2,
+      "intervalRate": 18.93,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.79,
-      "intervalRate": 60.27,
+      "winRate": 48.81,
+      "intervalRate": 60.21,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 51.95,
-      "intervalRate": 20.71,
+      "winRate": 52.03,
+      "intervalRate": 20.86,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "585": [
     {
       "winRate": 48.47,
-      "intervalRate": 23.84,
+      "intervalRate": 23.51,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.5,
-      "intervalRate": 59.08,
+      "winRate": 50.32,
+      "intervalRate": 59.1,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.15,
-      "intervalRate": 17.08,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "549": [
-    {
-      "winRate": 45.52,
-      "intervalRate": 20.62,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 46.63,
-      "intervalRate": 58.87,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 49.48,
-      "intervalRate": 20.51,
+      "winRate": 52.44,
+      "intervalRate": 17.39,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "583": [
     {
-      "winRate": 47.01,
-      "intervalRate": 19.94,
+      "winRate": 47.53,
+      "intervalRate": 20.01,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 50.47,
-      "intervalRate": 59.78,
+      "winRate": 50.39,
+      "intervalRate": 59.59,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 52.24,
-      "intervalRate": 20.28,
+      "winRate": 52.53,
+      "intervalRate": 20.39,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "188": [
     {
-      "winRate": 47.51,
-      "intervalRate": 20.05,
+      "winRate": 47.74,
+      "intervalRate": 19.94,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.73,
-      "intervalRate": 59.15,
+      "winRate": 48.88,
+      "intervalRate": 59.06,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.14,
-      "intervalRate": 20.8,
-      "durationRange": "后期（16 分钟+）"
-    }
-  ],
-  "547": [
-    {
-      "winRate": 49.01,
-      "intervalRate": 21.64,
-      "durationRange": "前期（0-11 分钟）"
-    },
-    {
-      "winRate": 49.33,
-      "intervalRate": 58.63,
-      "durationRange": "中期（11-16 分钟）"
-    },
-    {
-      "winRate": 50.14,
-      "intervalRate": 19.73,
+      "winRate": 48.03,
+      "intervalRate": 21,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "584": [
     {
-      "winRate": 48.95,
-      "intervalRate": 20.79,
+      "winRate": 49.47,
+      "intervalRate": 20.4,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48,
-      "intervalRate": 58.44,
+      "winRate": 48.28,
+      "intervalRate": 58.66,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 46.31,
-      "intervalRate": 20.77,
+      "winRate": 46.05,
+      "intervalRate": 20.94,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "577": [
     {
-      "winRate": 50,
-      "intervalRate": 22.73,
+      "winRate": 50.37,
+      "intervalRate": 22.44,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 51.02,
-      "intervalRate": 59.44,
+      "winRate": 51.13,
+      "intervalRate": 59.54,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 49.96,
-      "intervalRate": 17.84,
+      "winRate": 49.78,
+      "intervalRate": 18.02,
       "durationRange": "后期（16 分钟+）"
     }
   ],
-  "138": [
+  "547": [
     {
-      "winRate": 44.14,
-      "intervalRate": 19.85,
+      "winRate": 49.14,
+      "intervalRate": 21.38,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 48.3,
-      "intervalRate": 59.75,
+      "winRate": 49.48,
+      "intervalRate": 58.89,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 50.26,
-      "intervalRate": 20.4,
+      "winRate": 49.95,
+      "intervalRate": 19.73,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "646": [
     {
-      "winRate": 50,
-      "intervalRate": 23.14,
+      "winRate": 49.72,
+      "intervalRate": 23.28,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.99,
-      "intervalRate": 57.7,
+      "winRate": 49.09,
+      "intervalRate": 57.47,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.09,
-      "intervalRate": 19.16,
+      "winRate": 47.99,
+      "intervalRate": 19.25,
       "durationRange": "后期（16 分钟+）"
     }
   ],
   "160": [
     {
-      "winRate": 48.19,
-      "intervalRate": 19.23,
+      "winRate": 49.47,
+      "intervalRate": 19.42,
       "durationRange": "前期（0-11 分钟）"
     },
     {
-      "winRate": 49.93,
-      "intervalRate": 59.31,
+      "winRate": 50.07,
+      "intervalRate": 59.12,
       "durationRange": "中期（11-16 分钟）"
     },
     {
-      "winRate": 48.89,
-      "intervalRate": 21.46,
+      "winRate": 49.36,
+      "intervalRate": 21.47,
+      "durationRange": "后期（16 分钟+）"
+    }
+  ],
+  "138": [
+    {
+      "winRate": 43.29,
+      "intervalRate": 19.81,
+      "durationRange": "前期（0-11 分钟）"
+    },
+    {
+      "winRate": 48.16,
+      "intervalRate": 59.69,
+      "durationRange": "中期（11-16 分钟）"
+    },
+    {
+      "winRate": 50.33,
+      "intervalRate": 20.51,
       "durationRange": "后期（16 分钟+）"
     }
   ]
